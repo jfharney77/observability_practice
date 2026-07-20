@@ -1,0 +1,3 @@
+- Medieval castle architecture emerged as a response to the need for defense and security during the Middle Ages, characterized by features such as thick walls, towers, and moats (Source: Encyclopedia Overview Entry, https://example.org/overview).
+- Recent surveys highlight ongoing research in medieval castle architecture, focusing on historical significance and the evolution of design principles over time (Source: Survey Paper: State of the Field, https://example.org/survey).
+- Industry reports indicate that modern interpretations of medieval castle architecture are seeing a resurgence in popularity, influencing contemporary design and tourism (Source: Industry Report 2026, https://example.org/report-2026).

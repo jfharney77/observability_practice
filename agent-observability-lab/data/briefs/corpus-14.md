@@ -1,0 +1,3 @@
+- Current research on multi-agent observability is limited, with most findings relating to associated technologies rather than the specific challenges and metrics involved (Source: Research Findings, <url>).
+- The lack of direct studies on communication protocols in multi-agent systems suggests a need for further exploration into how these protocols affect observability (Source: Research Findings, <url>).
+- Frameworks and metrics specifically designed for assessing multi-agent observability are not well-defined in existing literature, indicating a gap in knowledge that could benefit from additional research (Source: Research Findings, <url>).

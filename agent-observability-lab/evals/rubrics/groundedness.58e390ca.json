@@ -1,0 +1,13 @@
+{
+  "metric": "groundedness",
+  "criterion": "Each bullet's citation supports the sentence it is attached to.",
+  "criterion_sha": "58e390ca",
+  "judge_model": "gpt-4o",
+  "steps": [
+    "Step 1: Identify the sentence and its attached citation in the research brief. Verify that the citation is correctly formatted and corresponds to a source listed in the bibliography or reference section.",
+    "Step 2: Access the cited source and locate the specific information or data that is referenced in the sentence. Ensure that the source is accessible and that the relevant section can be found.",
+    "Step 3: Compare the information in the cited source with the content of the sentence. Check for accuracy, relevance, and whether the source directly supports the claim or data presented in the sentence.",
+    "Step 4: Evaluate the strength of the support provided by the citation. Consider whether the source is authoritative, up-to-date, and directly applicable to the sentence's claim.",
+    "Step 5: Assign a score from 1 to 5 based on the following criteria: 1 - Citation does not support the sentence at all; 2 - Citation provides minimal or indirect support; 3 - Citation provides some support but lacks clarity or directness; 4 - Citation mostly supports the sentence with minor issues; 5 - Citation fully and clearly supports the sentence."
+  ]
+}

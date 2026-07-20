@@ -1,0 +1,16 @@
+# Headless init: provisions the org, project, API keys, and a login user on
+# first boot so the app can send traces without any UI setup.
+# Keys here must match .env at the repo root of agent-observability-lab.
+# Local-only credentials — do not reuse anywhere real.
+services:
+  langfuse-web:
+    environment:
+      LANGFUSE_INIT_ORG_ID: spec00-org
+      LANGFUSE_INIT_ORG_NAME: Observability Lab
+      LANGFUSE_INIT_PROJECT_ID: spec00
+      LANGFUSE_INIT_PROJECT_NAME: agent-observability-lab
+      LANGFUSE_INIT_PROJECT_PUBLIC_KEY: pk-lf-spec00-local-0000000001
+      LANGFUSE_INIT_PROJECT_SECRET_KEY: sk-lf-spec00-local-0000000001
+      LANGFUSE_INIT_USER_EMAIL: jfharney@gmail.com
+      LANGFUSE_INIT_USER_NAME: John
+      LANGFUSE_INIT_USER_PASSWORD: spec00-local-password

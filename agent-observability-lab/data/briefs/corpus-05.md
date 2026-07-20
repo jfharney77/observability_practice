@@ -1,0 +1,5 @@
+- Multi-agent observability can benefit from tools like Langfuse, which offers tracing and metrics to capture nested observations in LLM applications, enhancing visibility into agent interactions. (Source: Langfuse: Open Source LLM Engineering Platform, https://langfuse.com/docs)
+
+- The standardization of attributes in the OpenTelemetry GenAI Semantic Conventions allows for consistent recording of model names and token usage across various LLM vendors, facilitating better observability in multi-agent systems. (Source: OpenTelemetry GenAI Semantic Conventions, https://opentelemetry.io/docs/specs/semconv/gen-ai/)
+
+- LangGraph enables modeling of multi-agent workflows through state graphs, where agents and tools are represented as nodes, allowing for effective tracking of interactions and handoffs in complex systems. (Source: LangGraph: Multi-Agent Workflows, https://langchain-ai.github.io/langgraph/)

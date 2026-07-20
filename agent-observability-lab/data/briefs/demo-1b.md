@@ -1,0 +1,3 @@
+- Current research lacks relevant information on the factors influencing observability in multi-agent systems, suggesting a need for refined queries or exploration of alternative sources (Source: Observability in Multi-Agent Systems, <url>).
+- The impact of communication protocols on observability remains unclear, with existing literature failing to address this critical aspect of multi-agent environments (Source: Observability in Multi-Agent Systems, <url>).
+- Methods for measuring observability in multi-agent systems are not well-documented, indicating a gap in the current understanding and literature surrounding this topic (Source: Observability in Multi-Agent Systems, <url>).

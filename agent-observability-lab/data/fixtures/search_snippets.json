@@ -1,0 +1,81 @@
+{
+  "snippets": [
+    {
+      "keywords": ["langfuse", "observability", "tracing", "telemetry"],
+      "title": "Langfuse: Open Source LLM Engineering Platform",
+      "url": "https://langfuse.com/docs",
+      "snippet": "Langfuse provides tracing, evals, prompt management and metrics for LLM applications. Traces capture nested observations: spans, generations, and events."
+    },
+    {
+      "keywords": ["langfuse", "observability", "tracing", "opentelemetry", "otel"],
+      "title": "OpenTelemetry GenAI Semantic Conventions",
+      "url": "https://opentelemetry.io/docs/specs/semconv/gen-ai/",
+      "snippet": "The gen_ai.* attribute namespace standardizes how LLM spans record model name, token usage, and prompts across vendors."
+    },
+    {
+      "keywords": ["agent", "multi-agent", "langgraph", "orchestration"],
+      "title": "LangGraph: Multi-Agent Workflows",
+      "url": "https://langchain-ai.github.io/langgraph/",
+      "snippet": "LangGraph models agent applications as state graphs. Nodes are agents or tools; edges define handoffs. Supports cycles, persistence, and streaming."
+    },
+    {
+      "keywords": ["agent", "multi-agent", "failure", "mast"],
+      "title": "Why Do Multi-Agent LLM Systems Fail? (MAST)",
+      "url": "https://arxiv.org/abs/2503.13657",
+      "snippet": "MAST identifies 14 failure modes across specification, inter-agent misalignment, and verification categories, from a study of 200+ multi-agent traces."
+    },
+    {
+      "keywords": ["judge", "llm-as-a-judge", "eval", "evaluation", "g-eval"],
+      "title": "G-Eval: NLG Evaluation using GPT-4",
+      "url": "https://arxiv.org/abs/2303.16634",
+      "snippet": "G-Eval uses chain-of-thought and form-filling to score generated text against custom criteria, achieving higher human correlation than prior metrics."
+    },
+    {
+      "keywords": ["judge", "bias", "pairwise", "mt-bench"],
+      "title": "Judging LLM-as-a-Judge with MT-Bench",
+      "url": "https://arxiv.org/abs/2306.05685",
+      "snippet": "LLM judges show position bias, verbosity bias, and self-enhancement bias. Order swapping with consistency filtering mitigates position bias."
+    },
+    {
+      "keywords": ["reliability", "pass^k", "tau-bench", "consistency"],
+      "title": "tau-bench: Benchmarking Tool-Agent-User Interaction",
+      "url": "https://arxiv.org/abs/2406.12045",
+      "snippet": "tau-bench scores agents by deterministic checks of final database state and introduces pass^k: success across all k independent trials of the same task."
+    },
+    {
+      "keywords": ["anomaly", "detection", "lumimas", "monitoring", "real-time"],
+      "title": "LumiMAS: Real-Time Failure Detection for Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2508.12412",
+      "snippet": "A lightweight anomaly detector trained on benign telemetry flags multi-agent failures in milliseconds, with an LLM layer classifying only flagged runs."
+    },
+    {
+      "keywords": ["climate", "solar", "energy", "renewable"],
+      "title": "IEA Renewables Report",
+      "url": "https://www.iea.org/reports/renewables",
+      "snippet": "Solar PV accounts for the majority of new global electricity capacity additions, driven by falling module costs and supportive policy."
+    },
+    {
+      "keywords": ["coffee", "caffeine", "health"],
+      "title": "Coffee Consumption and Health Outcomes: Umbrella Review",
+      "url": "https://www.bmj.com/content/359/bmj.j5024",
+      "snippet": "Moderate coffee consumption (3-4 cups/day) is associated with lower risk of several chronic diseases in observational studies."
+    }
+  ],
+  "default": [
+    {
+      "title": "Encyclopedia Overview Entry",
+      "url": "https://example.org/overview",
+      "snippet": "A general reference overview of the requested topic, covering definitions, history, and current developments."
+    },
+    {
+      "title": "Survey Paper: State of the Field",
+      "url": "https://example.org/survey",
+      "snippet": "A recent survey summarizing key findings, open problems, and consensus views among researchers on this topic."
+    },
+    {
+      "title": "Industry Report 2026",
+      "url": "https://example.org/report-2026",
+      "snippet": "An industry analysis with adoption statistics, notable case studies, and forecasts related to the topic."
+    }
+  ]
+}

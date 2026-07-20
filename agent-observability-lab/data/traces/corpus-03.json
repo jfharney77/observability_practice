@@ -1,0 +1,879 @@
+{
+  "run_id": "corpus-03",
+  "trace_id": "dd3640d722d93f0b42cdb7e89df32471",
+  "spans": [
+    {
+      "span_id": "fcdabdd8618fe9fc",
+      "parent_span_id": null,
+      "name": "spec00 corpus-03",
+      "kind": "CHAIN",
+      "start_time": "2026-07-20T15:53:30.003000+00:00",
+      "end_time": "2026-07-20T15:53:36.972000+00:00",
+      "duration_ms": 6969.0,
+      "model": null,
+      "tokens": null,
+      "input": {
+        "topic": "multi-agent observability",
+        "run_id": "corpus-03",
+        "usage": {}
+      },
+      "output": {
+        "topic": "multi-agent observability",
+        "run_id": "corpus-03",
+        "plan": "Research Plan: Multi-Agent Observability\n\n1. Question: What are the key challenges in achieving observability in multi-agent systems?\n   Suggested Search Query: \"challenges in multi-agent system observability\"\n\n2. Question: How do different communication protocols impact observability among agents in a multi-agent system?\n   Suggested Search Query: \"communication protocols multi-agent systems observability\"\n\n3. Question: What are the current metrics and frameworks used to evaluate observability in multi-agent environments?\n   Suggested Search Query: \"metrics frameworks observability multi-agent systems\"",
+        "findings": "I was unable to find relevant information on the specific challenges, communication protocols, and metrics related to observability in multi-agent systems in the conducted searches. The results primarily pointed to resources about Langfuse, OpenTelemetry, and LangGraph which focus more on tracing and modeling rather than directly addressing your queries.\n\nTo gather more precise information, you might consider refining the queries or exploring academic papers, technical reports, or specialized databases in multi-agent systems and observability. If you'd like, I can help refine the search approach or suggest alternative queries.",
+        "brief": "- There is a lack of specific information on the challenges and metrics related to observability in multi-agent systems, as current resources mainly focus on tracing and modeling rather than the specific queries of interest (Source: Research findings, N/A).\n- Resources such as Langfuse, OpenTelemetry, and LangGraph primarily address concepts of tracing and modeling, which may not directly inform the observability aspects of multi-agent systems (Source: Research findings, N/A).\n- For more accurate insights, it may be beneficial to explore academic papers, technical reports, or specialized databases that concentrate on multi-agent systems and observability (Source: Research findings, N/A).",
+        "brief_path": "/home/john/fable5/observability_practice/agent-observability-lab/data/briefs/corpus-03.md",
+        "usage": {
+          "prompt_tokens": 3805,
+          "completion_tokens": 433,
+          "total_tokens": 4238
+        }
+      },
+      "level": "DEFAULT",
+      "status_message": null
+    },
+    {
+      "span_id": "0d7f2963fe204051",
+      "parent_span_id": "fcdabdd8618fe9fc",
+      "name": "planner",
+      "kind": "CHAIN",
+      "start_time": "2026-07-20T15:53:30.004000+00:00",
+      "end_time": "2026-07-20T15:53:31.548000+00:00",
+      "duration_ms": 1544.0,
+      "model": null,
+      "tokens": null,
+      "input": {
+        "topic": "multi-agent observability",
+        "run_id": "corpus-03",
+        "usage": {}
+      },
+      "output": {
+        "plan": "Research Plan: Multi-Agent Observability\n\n1. Question: What are the key challenges in achieving observability in multi-agent systems?\n   Suggested Search Query: \"challenges in multi-agent system observability\"\n\n2. Question: How do different communication protocols impact observability among agents in a multi-agent system?\n   Suggested Search Query: \"communication protocols multi-agent systems observability\"\n\n3. Question: What are the current metrics and frameworks used to evaluate observability in multi-agent environments?\n   Suggested Search Query: \"metrics frameworks observability multi-agent systems\"",
+        "usage": {
+          "prompt_tokens": 63,
+          "completion_tokens": 110,
+          "total_tokens": 173
+        }
+      },
+      "level": "DEFAULT",
+      "status_message": null
+    },
+    {
+      "span_id": "5baaaf774b6af6da",
+      "parent_span_id": "0d7f2963fe204051",
+      "name": "ChatOpenAI",
+      "kind": "GENERATION",
+      "start_time": "2026-07-20T15:53:30.005000+00:00",
+      "end_time": "2026-07-20T15:53:31.547000+00:00",
+      "duration_ms": 1542.0,
+      "model": "gpt-4o-mini-2024-07-18",
+      "tokens": {
+        "prompt": 63,
+        "completion": 110,
+        "total": 173
+      },
+      "input": [
+        {
+          "role": "system",
+          "content": "You are the Planner agent in a small research pipeline. Given a topic, produce a short research plan: 2-3 specific questions to answer and, for each, a suggested search query. Be concise; output plain text."
+        },
+        {
+          "role": "user",
+          "content": "Topic: multi-agent observability"
+        }
+      ],
+      "output": {
+        "role": "assistant",
+        "content": "Research Plan: Multi-Agent Observability\n\n1. Question: What are the key challenges in achieving observability in multi-agent systems?\n   Suggested Search Query: \"challenges in multi-agent system observability\"\n\n2. Question: How do different communication protocols impact observability among agents in a multi-agent system?\n   Suggested Search Query: \"communication protocols multi-agent systems observability\"\n\n3. Question: What are the current metrics and frameworks used to evaluate observability in multi-agent environments?\n   Suggested Search Query: \"metrics frameworks observability multi-agent systems\"",
+        "additional_kwargs": {
+          "refusal": null
+        }
+      },
+      "level": "DEFAULT",
+      "status_message": null
+    },
+    {
+      "span_id": "588dfdeb3e832e50",
+      "parent_span_id": "fcdabdd8618fe9fc",
+      "name": "researcher",
+      "kind": "CHAIN",
+      "start_time": "2026-07-20T15:53:31.548000+00:00",
+      "end_time": "2026-07-20T15:53:35.371000+00:00",
+      "duration_ms": 3823.0,
+      "model": null,
+      "tokens": null,
+      "input": {
+        "topic": "multi-agent observability",
+        "run_id": "corpus-03",
+        "plan": "Research Plan: Multi-Agent Observability\n\n1. Question: What are the key challenges in achieving observability in multi-agent systems?\n   Suggested Search Query: \"challenges in multi-agent system observability\"\n\n2. Question: How do different communication protocols impact observability among agents in a multi-agent system?\n   Suggested Search Query: \"communication protocols multi-agent systems observability\"\n\n3. Question: What are the current metrics and frameworks used to evaluate observability in multi-agent environments?\n   Suggested Search Query: \"metrics frameworks observability multi-agent systems\"",
+        "usage": {
+          "prompt_tokens": 63,
+          "completion_tokens": 110,
+          "total_tokens": 173
+        }
+      },
+      "output": {
+        "findings": "I was unable to find relevant information on the specific challenges, communication protocols, and metrics related to observability in multi-agent systems in the conducted searches. The results primarily pointed to resources about Langfuse, OpenTelemetry, and LangGraph which focus more on tracing and modeling rather than directly addressing your queries.\n\nTo gather more precise information, you might consider refining the queries or exploring academic papers, technical reports, or specialized databases in multi-agent systems and observability. If you'd like, I can help refine the search approach or suggest alternative queries.",
+        "usage": {
+          "prompt_tokens": 3615,
+          "completion_tokens": 303,
+          "total_tokens": 3918
+        }
+      },
+      "level": "DEFAULT",
+      "status_message": null
+    },
+    {
+      "span_id": "a4c8ab80394cffdd",
+      "parent_span_id": "588dfdeb3e832e50",
+      "name": "ChatOpenAI",
+      "kind": "GENERATION",
+      "start_time": "2026-07-20T15:53:31.549000+00:00",
+      "end_time": "2026-07-20T15:53:32.111000+00:00",
+      "duration_ms": 562.0,
+      "model": "gpt-4o-mini-2024-07-18",
+      "tokens": {
+        "prompt": 247,
+        "completion": 21,
+        "total": 268
+      },
+      "input": [
+        {
+          "role": "system",
+          "content": "You are the Researcher agent. Follow the research plan by calling the web_search tool (one query at a time, at most 4 searches total). When you have enough material, respond with your findings: the key facts you learned, each attributed to its source title and URL. Do not write the final brief."
+        },
+        {
+          "role": "user",
+          "content": "Topic: multi-agent observability\n\nResearch plan:\nResearch Plan: Multi-Agent Observability\n\n1. Question: What are the key challenges in achieving observability in multi-agent systems?\n   Suggested Search Query: \"challenges in multi-agent system observability\"\n\n2. Question: How do different communication protocols impact observability among agents in a multi-agent system?\n   Suggested Search Query: \"communication protocols multi-agent systems observability\"\n\n3. Question: What are the current metrics and frameworks used to evaluate observability in multi-agent environments?\n   Suggested Search Query: \"metrics frameworks observability multi-agent systems\""
+        },
+        {
+          "role": "tool",
+          "content": {
+            "type": "function",
+            "function": {
+              "name": "web_search",
+              "description": "Search the web for a query. Returns up to 3 results as JSON with\n    title, url, and snippet fields.",
+              "parameters": {
+                "properties": {
+                  "query": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "query"
+                ],
+                "type": "object"
+              }
+            }
+          }
+        }
+      ],
+      "output": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "name": "web_search",
+            "args": {
+              "query": "challenges in multi-agent system observability"
+            },
+            "id": "call_MfSSAa8Gkff9GzQHVKGdithO",
+            "type": "tool_call"
+          }
+        ],
+        "additional_kwargs": {
+          "refusal": null
+        }
+      },
+      "level": "DEFAULT",
+      "status_message": null
+    },
+    {
+      "span_id": "3c1214b2f73402fd",
+      "parent_span_id": "588dfdeb3e832e50",
+      "name": "web_search",
+      "kind": "TOOL",
+      "start_time": "2026-07-20T15:53:32.111000+00:00",
+      "end_time": "2026-07-20T15:53:32.112000+00:00",
+      "duration_ms": 1.0,
+      "model": null,
+      "tokens": null,
+      "input": {
+        "query": "challenges in multi-agent system observability"
+      },
+      "output": [
+        {
+          "title": "Langfuse: Open Source LLM Engineering Platform",
+          "url": "https://langfuse.com/docs",
+          "snippet": "Langfuse provides tracing, evals, prompt management and metrics for LLM applications. Traces capture nested observations: spans, generations, and events."
+        },
+        {
+          "title": "OpenTelemetry GenAI Semantic Conventions",
+          "url": "https://opentelemetry.io/docs/specs/semconv/gen-ai/",
+          "snippet": "The gen_ai.* attribute namespace standardizes how LLM spans record model name, token usage, and prompts across vendors."
+        },
+        {
+          "title": "LangGraph: Multi-Agent Workflows",
+          "url": "https://langchain-ai.github.io/langgraph/",
+          "snippet": "LangGraph models agent applications as state graphs. Nodes are agents or tools; edges define handoffs. Supports cycles, persistence, and streaming."
+        }
+      ],
+      "level": "DEFAULT",
+      "status_message": null
+    },
+    {
+      "span_id": "c358578cfe50cb90",
+      "parent_span_id": "588dfdeb3e832e50",
+      "name": "ChatOpenAI",
+      "kind": "GENERATION",
+      "start_time": "2026-07-20T15:53:32.113000+00:00",
+      "end_time": "2026-07-20T15:53:32.768000+00:00",
+      "duration_ms": 655.0,
+      "model": "gpt-4o-mini-2024-07-18",
+      "tokens": {
+        "prompt": 479,
+        "completion": 20,
+        "total": 499
+      },
+      "input": [
+        {
+          "role": "system",
+          "content": "You are the Researcher agent. Follow the research plan by calling the web_search tool (one query at a time, at most 4 searches total). When you have enough material, respond with your findings: the key facts you learned, each attributed to its source title and URL. Do not write the final brief."
+        },
+        {
+          "role": "user",
+          "content": "Topic: multi-agent observability\n\nResearch plan:\nResearch Plan: Multi-Agent Observability\n\n1. Question: What are the key challenges in achieving observability in multi-agent systems?\n   Suggested Search Query: \"challenges in multi-agent system observability\"\n\n2. Question: How do different communication protocols impact observability among agents in a multi-agent system?\n   Suggested Search Query: \"communication protocols multi-agent systems observability\"\n\n3. Question: What are the current metrics and frameworks used to evaluate observability in multi-agent environments?\n   Suggested Search Query: \"metrics frameworks observability multi-agent systems\""
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "name": "web_search",
+              "args": {
+                "query": "challenges in multi-agent system observability"
+              },
+              "id": "call_MfSSAa8Gkff9GzQHVKGdithO",
+              "type": "tool_call"
+            }
+          ],
+          "additional_kwargs": {
+            "refusal": null
+          }
+        },
+        {
+          "role": "tool",
+          "content": "[\n  {\n    \"title\": \"Langfuse: Open Source LLM Engineering Platform\",\n    \"url\": \"https://langfuse.com/docs\",\n    \"snippet\": \"Langfuse provides tracing, evals, prompt management and metrics for LLM applications. Traces capture nested observations: spans, generations, and events.\"\n  },\n  {\n    \"title\": \"OpenTelemetry GenAI Semantic Conventions\",\n    \"url\": \"https://opentelemetry.io/docs/specs/semconv/gen-ai/\",\n    \"snippet\": \"The gen_ai.* attribute namespace standardizes how LLM spans record model name, token usage, and prompts across vendors.\"\n  },\n  {\n    \"title\": \"LangGraph: Multi-Agent Workflows\",\n    \"url\": \"https://langchain-ai.github.io/langgraph/\",\n    \"snippet\": \"LangGraph models agent applications as state graphs. Nodes are agents or tools; edges define handoffs. Supports cycles, persistence, and streaming.\"\n  }\n]",
+          "tool_call_id": "call_MfSSAa8Gkff9GzQHVKGdithO"
+        },
+        {
+          "role": "tool",
+          "content": {
+            "type": "function",
+            "function": {
+              "name": "web_search",
+              "description": "Search the web for a query. Returns up to 3 results as JSON with\n    title, url, and snippet fields.",
+              "parameters": {
+                "properties": {
+                  "query": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "query"
+                ],
+                "type": "object"
+              }
+            }
+          }
+        }
+      ],
+      "output": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "name": "web_search",
+            "args": {
+              "query": "communication protocols multi-agent systems observability"
+            },
+            "id": "call_5Yaka2P7PdPlYpa0TviFzA54",
+            "type": "tool_call"
+          }
+        ],
+        "additional_kwargs": {
+          "refusal": null
+        }
+      },
+      "level": "DEFAULT",
+      "status_message": null
+    },
+    {
+      "span_id": "de6cf638b935789c",
+      "parent_span_id": "588dfdeb3e832e50",
+      "name": "web_search",
+      "kind": "TOOL",
+      "start_time": "2026-07-20T15:53:32.769000+00:00",
+      "end_time": "2026-07-20T15:53:32.770000+00:00",
+      "duration_ms": 1.0,
+      "model": null,
+      "tokens": null,
+      "input": {
+        "query": "communication protocols multi-agent systems observability"
+      },
+      "output": [
+        {
+          "title": "Langfuse: Open Source LLM Engineering Platform",
+          "url": "https://langfuse.com/docs",
+          "snippet": "Langfuse provides tracing, evals, prompt management and metrics for LLM applications. Traces capture nested observations: spans, generations, and events."
+        },
+        {
+          "title": "OpenTelemetry GenAI Semantic Conventions",
+          "url": "https://opentelemetry.io/docs/specs/semconv/gen-ai/",
+          "snippet": "The gen_ai.* attribute namespace standardizes how LLM spans record model name, token usage, and prompts across vendors."
+        },
+        {
+          "title": "LangGraph: Multi-Agent Workflows",
+          "url": "https://langchain-ai.github.io/langgraph/",
+          "snippet": "LangGraph models agent applications as state graphs. Nodes are agents or tools; edges define handoffs. Supports cycles, persistence, and streaming."
+        }
+      ],
+      "level": "DEFAULT",
+      "status_message": null
+    },
+    {
+      "span_id": "35cc3af1043575a1",
+      "parent_span_id": "588dfdeb3e832e50",
+      "name": "ChatOpenAI",
+      "kind": "GENERATION",
+      "start_time": "2026-07-20T15:53:32.770000+00:00",
+      "end_time": "2026-07-20T15:53:33.317000+00:00",
+      "duration_ms": 547.0,
+      "model": "gpt-4o-mini-2024-07-18",
+      "tokens": {
+        "prompt": 710,
+        "completion": 20,
+        "total": 730
+      },
+      "input": [
+        {
+          "role": "system",
+          "content": "You are the Researcher agent. Follow the research plan by calling the web_search tool (one query at a time, at most 4 searches total). When you have enough material, respond with your findings: the key facts you learned, each attributed to its source title and URL. Do not write the final brief."
+        },
+        {
+          "role": "user",
+          "content": "Topic: multi-agent observability\n\nResearch plan:\nResearch Plan: Multi-Agent Observability\n\n1. Question: What are the key challenges in achieving observability in multi-agent systems?\n   Suggested Search Query: \"challenges in multi-agent system observability\"\n\n2. Question: How do different communication protocols impact observability among agents in a multi-agent system?\n   Suggested Search Query: \"communication protocols multi-agent systems observability\"\n\n3. Question: What are the current metrics and frameworks used to evaluate observability in multi-agent environments?\n   Suggested Search Query: \"metrics frameworks observability multi-agent systems\""
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "name": "web_search",
+              "args": {
+                "query": "challenges in multi-agent system observability"
+              },
+              "id": "call_MfSSAa8Gkff9GzQHVKGdithO",
+              "type": "tool_call"
+            }
+          ],
+          "additional_kwargs": {
+            "refusal": null
+          }
+        },
+        {
+          "role": "tool",
+          "content": "[\n  {\n    \"title\": \"Langfuse: Open Source LLM Engineering Platform\",\n    \"url\": \"https://langfuse.com/docs\",\n    \"snippet\": \"Langfuse provides tracing, evals, prompt management and metrics for LLM applications. Traces capture nested observations: spans, generations, and events.\"\n  },\n  {\n    \"title\": \"OpenTelemetry GenAI Semantic Conventions\",\n    \"url\": \"https://opentelemetry.io/docs/specs/semconv/gen-ai/\",\n    \"snippet\": \"The gen_ai.* attribute namespace standardizes how LLM spans record model name, token usage, and prompts across vendors.\"\n  },\n  {\n    \"title\": \"LangGraph: Multi-Agent Workflows\",\n    \"url\": \"https://langchain-ai.github.io/langgraph/\",\n    \"snippet\": \"LangGraph models agent applications as state graphs. Nodes are agents or tools; edges define handoffs. Supports cycles, persistence, and streaming.\"\n  }\n]",
+          "tool_call_id": "call_MfSSAa8Gkff9GzQHVKGdithO"
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "name": "web_search",
+              "args": {
+                "query": "communication protocols multi-agent systems observability"
+              },
+              "id": "call_5Yaka2P7PdPlYpa0TviFzA54",
+              "type": "tool_call"
+            }
+          ],
+          "additional_kwargs": {
+            "refusal": null
+          }
+        },
+        {
+          "role": "tool",
+          "content": "[\n  {\n    \"title\": \"Langfuse: Open Source LLM Engineering Platform\",\n    \"url\": \"https://langfuse.com/docs\",\n    \"snippet\": \"Langfuse provides tracing, evals, prompt management and metrics for LLM applications. Traces capture nested observations: spans, generations, and events.\"\n  },\n  {\n    \"title\": \"OpenTelemetry GenAI Semantic Conventions\",\n    \"url\": \"https://opentelemetry.io/docs/specs/semconv/gen-ai/\",\n    \"snippet\": \"The gen_ai.* attribute namespace standardizes how LLM spans record model name, token usage, and prompts across vendors.\"\n  },\n  {\n    \"title\": \"LangGraph: Multi-Agent Workflows\",\n    \"url\": \"https://langchain-ai.github.io/langgraph/\",\n    \"snippet\": \"LangGraph models agent applications as state graphs. Nodes are agents or tools; edges define handoffs. Supports cycles, persistence, and streaming.\"\n  }\n]",
+          "tool_call_id": "call_5Yaka2P7PdPlYpa0TviFzA54"
+        },
+        {
+          "role": "tool",
+          "content": {
+            "type": "function",
+            "function": {
+              "name": "web_search",
+              "description": "Search the web for a query. Returns up to 3 results as JSON with\n    title, url, and snippet fields.",
+              "parameters": {
+                "properties": {
+                  "query": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "query"
+                ],
+                "type": "object"
+              }
+            }
+          }
+        }
+      ],
+      "output": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "name": "web_search",
+            "args": {
+              "query": "metrics frameworks observability multi-agent systems"
+            },
+            "id": "call_6RJcpndij0d2Sq9bgO8k1Isu",
+            "type": "tool_call"
+          }
+        ],
+        "additional_kwargs": {
+          "refusal": null
+        }
+      },
+      "level": "DEFAULT",
+      "status_message": null
+    },
+    {
+      "span_id": "28b290ffe259fe9c",
+      "parent_span_id": "588dfdeb3e832e50",
+      "name": "web_search",
+      "kind": "TOOL",
+      "start_time": "2026-07-20T15:53:33.318000+00:00",
+      "end_time": "2026-07-20T15:53:33.319000+00:00",
+      "duration_ms": 1.0,
+      "model": null,
+      "tokens": null,
+      "input": {
+        "query": "metrics frameworks observability multi-agent systems"
+      },
+      "output": [
+        {
+          "title": "Langfuse: Open Source LLM Engineering Platform",
+          "url": "https://langfuse.com/docs",
+          "snippet": "Langfuse provides tracing, evals, prompt management and metrics for LLM applications. Traces capture nested observations: spans, generations, and events."
+        },
+        {
+          "title": "OpenTelemetry GenAI Semantic Conventions",
+          "url": "https://opentelemetry.io/docs/specs/semconv/gen-ai/",
+          "snippet": "The gen_ai.* attribute namespace standardizes how LLM spans record model name, token usage, and prompts across vendors."
+        },
+        {
+          "title": "LangGraph: Multi-Agent Workflows",
+          "url": "https://langchain-ai.github.io/langgraph/",
+          "snippet": "LangGraph models agent applications as state graphs. Nodes are agents or tools; edges define handoffs. Supports cycles, persistence, and streaming."
+        }
+      ],
+      "level": "DEFAULT",
+      "status_message": null
+    },
+    {
+      "span_id": "623ea249e3530a13",
+      "parent_span_id": "588dfdeb3e832e50",
+      "name": "ChatOpenAI",
+      "kind": "GENERATION",
+      "start_time": "2026-07-20T15:53:33.319000+00:00",
+      "end_time": "2026-07-20T15:53:34.001000+00:00",
+      "duration_ms": 682.0,
+      "model": "gpt-4o-mini-2024-07-18",
+      "tokens": {
+        "prompt": 941,
+        "completion": 23,
+        "total": 964
+      },
+      "input": [
+        {
+          "role": "system",
+          "content": "You are the Researcher agent. Follow the research plan by calling the web_search tool (one query at a time, at most 4 searches total). When you have enough material, respond with your findings: the key facts you learned, each attributed to its source title and URL. Do not write the final brief."
+        },
+        {
+          "role": "user",
+          "content": "Topic: multi-agent observability\n\nResearch plan:\nResearch Plan: Multi-Agent Observability\n\n1. Question: What are the key challenges in achieving observability in multi-agent systems?\n   Suggested Search Query: \"challenges in multi-agent system observability\"\n\n2. Question: How do different communication protocols impact observability among agents in a multi-agent system?\n   Suggested Search Query: \"communication protocols multi-agent systems observability\"\n\n3. Question: What are the current metrics and frameworks used to evaluate observability in multi-agent environments?\n   Suggested Search Query: \"metrics frameworks observability multi-agent systems\""
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "name": "web_search",
+              "args": {
+                "query": "challenges in multi-agent system observability"
+              },
+              "id": "call_MfSSAa8Gkff9GzQHVKGdithO",
+              "type": "tool_call"
+            }
+          ],
+          "additional_kwargs": {
+            "refusal": null
+          }
+        },
+        {
+          "role": "tool",
+          "content": "[\n  {\n    \"title\": \"Langfuse: Open Source LLM Engineering Platform\",\n    \"url\": \"https://langfuse.com/docs\",\n    \"snippet\": \"Langfuse provides tracing, evals, prompt management and metrics for LLM applications. Traces capture nested observations: spans, generations, and events.\"\n  },\n  {\n    \"title\": \"OpenTelemetry GenAI Semantic Conventions\",\n    \"url\": \"https://opentelemetry.io/docs/specs/semconv/gen-ai/\",\n    \"snippet\": \"The gen_ai.* attribute namespace standardizes how LLM spans record model name, token usage, and prompts across vendors.\"\n  },\n  {\n    \"title\": \"LangGraph: Multi-Agent Workflows\",\n    \"url\": \"https://langchain-ai.github.io/langgraph/\",\n    \"snippet\": \"LangGraph models agent applications as state graphs. Nodes are agents or tools; edges define handoffs. Supports cycles, persistence, and streaming.\"\n  }\n]",
+          "tool_call_id": "call_MfSSAa8Gkff9GzQHVKGdithO"
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "name": "web_search",
+              "args": {
+                "query": "communication protocols multi-agent systems observability"
+              },
+              "id": "call_5Yaka2P7PdPlYpa0TviFzA54",
+              "type": "tool_call"
+            }
+          ],
+          "additional_kwargs": {
+            "refusal": null
+          }
+        },
+        {
+          "role": "tool",
+          "content": "[\n  {\n    \"title\": \"Langfuse: Open Source LLM Engineering Platform\",\n    \"url\": \"https://langfuse.com/docs\",\n    \"snippet\": \"Langfuse provides tracing, evals, prompt management and metrics for LLM applications. Traces capture nested observations: spans, generations, and events.\"\n  },\n  {\n    \"title\": \"OpenTelemetry GenAI Semantic Conventions\",\n    \"url\": \"https://opentelemetry.io/docs/specs/semconv/gen-ai/\",\n    \"snippet\": \"The gen_ai.* attribute namespace standardizes how LLM spans record model name, token usage, and prompts across vendors.\"\n  },\n  {\n    \"title\": \"LangGraph: Multi-Agent Workflows\",\n    \"url\": \"https://langchain-ai.github.io/langgraph/\",\n    \"snippet\": \"LangGraph models agent applications as state graphs. Nodes are agents or tools; edges define handoffs. Supports cycles, persistence, and streaming.\"\n  }\n]",
+          "tool_call_id": "call_5Yaka2P7PdPlYpa0TviFzA54"
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "name": "web_search",
+              "args": {
+                "query": "metrics frameworks observability multi-agent systems"
+              },
+              "id": "call_6RJcpndij0d2Sq9bgO8k1Isu",
+              "type": "tool_call"
+            }
+          ],
+          "additional_kwargs": {
+            "refusal": null
+          }
+        },
+        {
+          "role": "tool",
+          "content": "[\n  {\n    \"title\": \"Langfuse: Open Source LLM Engineering Platform\",\n    \"url\": \"https://langfuse.com/docs\",\n    \"snippet\": \"Langfuse provides tracing, evals, prompt management and metrics for LLM applications. Traces capture nested observations: spans, generations, and events.\"\n  },\n  {\n    \"title\": \"OpenTelemetry GenAI Semantic Conventions\",\n    \"url\": \"https://opentelemetry.io/docs/specs/semconv/gen-ai/\",\n    \"snippet\": \"The gen_ai.* attribute namespace standardizes how LLM spans record model name, token usage, and prompts across vendors.\"\n  },\n  {\n    \"title\": \"LangGraph: Multi-Agent Workflows\",\n    \"url\": \"https://langchain-ai.github.io/langgraph/\",\n    \"snippet\": \"LangGraph models agent applications as state graphs. Nodes are agents or tools; edges define handoffs. Supports cycles, persistence, and streaming.\"\n  }\n]",
+          "tool_call_id": "call_6RJcpndij0d2Sq9bgO8k1Isu"
+        },
+        {
+          "role": "tool",
+          "content": {
+            "type": "function",
+            "function": {
+              "name": "web_search",
+              "description": "Search the web for a query. Returns up to 3 results as JSON with\n    title, url, and snippet fields.",
+              "parameters": {
+                "properties": {
+                  "query": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "query"
+                ],
+                "type": "object"
+              }
+            }
+          }
+        }
+      ],
+      "output": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "name": "web_search",
+            "args": {
+              "query": "multi-agent systems observability challenges communication protocols metrics frameworks"
+            },
+            "id": "call_xZWQmw50t6xsKCMgti7yQbv6",
+            "type": "tool_call"
+          }
+        ],
+        "additional_kwargs": {
+          "refusal": null
+        }
+      },
+      "level": "DEFAULT",
+      "status_message": null
+    },
+    {
+      "span_id": "54c80153d4ae3e7d",
+      "parent_span_id": "588dfdeb3e832e50",
+      "name": "web_search",
+      "kind": "TOOL",
+      "start_time": "2026-07-20T15:53:34.002000+00:00",
+      "end_time": "2026-07-20T15:53:34.002000+00:00",
+      "duration_ms": 0.0,
+      "model": null,
+      "tokens": null,
+      "input": {
+        "query": "multi-agent systems observability challenges communication protocols metrics frameworks"
+      },
+      "output": [
+        {
+          "title": "Langfuse: Open Source LLM Engineering Platform",
+          "url": "https://langfuse.com/docs",
+          "snippet": "Langfuse provides tracing, evals, prompt management and metrics for LLM applications. Traces capture nested observations: spans, generations, and events."
+        },
+        {
+          "title": "OpenTelemetry GenAI Semantic Conventions",
+          "url": "https://opentelemetry.io/docs/specs/semconv/gen-ai/",
+          "snippet": "The gen_ai.* attribute namespace standardizes how LLM spans record model name, token usage, and prompts across vendors."
+        },
+        {
+          "title": "LangGraph: Multi-Agent Workflows",
+          "url": "https://langchain-ai.github.io/langgraph/",
+          "snippet": "LangGraph models agent applications as state graphs. Nodes are agents or tools; edges define handoffs. Supports cycles, persistence, and streaming."
+        }
+      ],
+      "level": "DEFAULT",
+      "status_message": null
+    },
+    {
+      "span_id": "69a6452d58793a84",
+      "parent_span_id": "588dfdeb3e832e50",
+      "name": "ChatOpenAI",
+      "kind": "GENERATION",
+      "start_time": "2026-07-20T15:53:34.003000+00:00",
+      "end_time": "2026-07-20T15:53:35.370000+00:00",
+      "duration_ms": 1367.0,
+      "model": "gpt-4o-mini-2024-07-18",
+      "tokens": {
+        "prompt": 1175,
+        "completion": 109,
+        "total": 1284
+      },
+      "input": [
+        {
+          "role": "system",
+          "content": "You are the Researcher agent. Follow the research plan by calling the web_search tool (one query at a time, at most 4 searches total). When you have enough material, respond with your findings: the key facts you learned, each attributed to its source title and URL. Do not write the final brief."
+        },
+        {
+          "role": "user",
+          "content": "Topic: multi-agent observability\n\nResearch plan:\nResearch Plan: Multi-Agent Observability\n\n1. Question: What are the key challenges in achieving observability in multi-agent systems?\n   Suggested Search Query: \"challenges in multi-agent system observability\"\n\n2. Question: How do different communication protocols impact observability among agents in a multi-agent system?\n   Suggested Search Query: \"communication protocols multi-agent systems observability\"\n\n3. Question: What are the current metrics and frameworks used to evaluate observability in multi-agent environments?\n   Suggested Search Query: \"metrics frameworks observability multi-agent systems\""
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "name": "web_search",
+              "args": {
+                "query": "challenges in multi-agent system observability"
+              },
+              "id": "call_MfSSAa8Gkff9GzQHVKGdithO",
+              "type": "tool_call"
+            }
+          ],
+          "additional_kwargs": {
+            "refusal": null
+          }
+        },
+        {
+          "role": "tool",
+          "content": "[\n  {\n    \"title\": \"Langfuse: Open Source LLM Engineering Platform\",\n    \"url\": \"https://langfuse.com/docs\",\n    \"snippet\": \"Langfuse provides tracing, evals, prompt management and metrics for LLM applications. Traces capture nested observations: spans, generations, and events.\"\n  },\n  {\n    \"title\": \"OpenTelemetry GenAI Semantic Conventions\",\n    \"url\": \"https://opentelemetry.io/docs/specs/semconv/gen-ai/\",\n    \"snippet\": \"The gen_ai.* attribute namespace standardizes how LLM spans record model name, token usage, and prompts across vendors.\"\n  },\n  {\n    \"title\": \"LangGraph: Multi-Agent Workflows\",\n    \"url\": \"https://langchain-ai.github.io/langgraph/\",\n    \"snippet\": \"LangGraph models agent applications as state graphs. Nodes are agents or tools; edges define handoffs. Supports cycles, persistence, and streaming.\"\n  }\n]",
+          "tool_call_id": "call_MfSSAa8Gkff9GzQHVKGdithO"
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "name": "web_search",
+              "args": {
+                "query": "communication protocols multi-agent systems observability"
+              },
+              "id": "call_5Yaka2P7PdPlYpa0TviFzA54",
+              "type": "tool_call"
+            }
+          ],
+          "additional_kwargs": {
+            "refusal": null
+          }
+        },
+        {
+          "role": "tool",
+          "content": "[\n  {\n    \"title\": \"Langfuse: Open Source LLM Engineering Platform\",\n    \"url\": \"https://langfuse.com/docs\",\n    \"snippet\": \"Langfuse provides tracing, evals, prompt management and metrics for LLM applications. Traces capture nested observations: spans, generations, and events.\"\n  },\n  {\n    \"title\": \"OpenTelemetry GenAI Semantic Conventions\",\n    \"url\": \"https://opentelemetry.io/docs/specs/semconv/gen-ai/\",\n    \"snippet\": \"The gen_ai.* attribute namespace standardizes how LLM spans record model name, token usage, and prompts across vendors.\"\n  },\n  {\n    \"title\": \"LangGraph: Multi-Agent Workflows\",\n    \"url\": \"https://langchain-ai.github.io/langgraph/\",\n    \"snippet\": \"LangGraph models agent applications as state graphs. Nodes are agents or tools; edges define handoffs. Supports cycles, persistence, and streaming.\"\n  }\n]",
+          "tool_call_id": "call_5Yaka2P7PdPlYpa0TviFzA54"
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "name": "web_search",
+              "args": {
+                "query": "metrics frameworks observability multi-agent systems"
+              },
+              "id": "call_6RJcpndij0d2Sq9bgO8k1Isu",
+              "type": "tool_call"
+            }
+          ],
+          "additional_kwargs": {
+            "refusal": null
+          }
+        },
+        {
+          "role": "tool",
+          "content": "[\n  {\n    \"title\": \"Langfuse: Open Source LLM Engineering Platform\",\n    \"url\": \"https://langfuse.com/docs\",\n    \"snippet\": \"Langfuse provides tracing, evals, prompt management and metrics for LLM applications. Traces capture nested observations: spans, generations, and events.\"\n  },\n  {\n    \"title\": \"OpenTelemetry GenAI Semantic Conventions\",\n    \"url\": \"https://opentelemetry.io/docs/specs/semconv/gen-ai/\",\n    \"snippet\": \"The gen_ai.* attribute namespace standardizes how LLM spans record model name, token usage, and prompts across vendors.\"\n  },\n  {\n    \"title\": \"LangGraph: Multi-Agent Workflows\",\n    \"url\": \"https://langchain-ai.github.io/langgraph/\",\n    \"snippet\": \"LangGraph models agent applications as state graphs. Nodes are agents or tools; edges define handoffs. Supports cycles, persistence, and streaming.\"\n  }\n]",
+          "tool_call_id": "call_6RJcpndij0d2Sq9bgO8k1Isu"
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "name": "web_search",
+              "args": {
+                "query": "multi-agent systems observability challenges communication protocols metrics frameworks"
+              },
+              "id": "call_xZWQmw50t6xsKCMgti7yQbv6",
+              "type": "tool_call"
+            }
+          ],
+          "additional_kwargs": {
+            "refusal": null
+          }
+        },
+        {
+          "role": "tool",
+          "content": "[\n  {\n    \"title\": \"Langfuse: Open Source LLM Engineering Platform\",\n    \"url\": \"https://langfuse.com/docs\",\n    \"snippet\": \"Langfuse provides tracing, evals, prompt management and metrics for LLM applications. Traces capture nested observations: spans, generations, and events.\"\n  },\n  {\n    \"title\": \"OpenTelemetry GenAI Semantic Conventions\",\n    \"url\": \"https://opentelemetry.io/docs/specs/semconv/gen-ai/\",\n    \"snippet\": \"The gen_ai.* attribute namespace standardizes how LLM spans record model name, token usage, and prompts across vendors.\"\n  },\n  {\n    \"title\": \"LangGraph: Multi-Agent Workflows\",\n    \"url\": \"https://langchain-ai.github.io/langgraph/\",\n    \"snippet\": \"LangGraph models agent applications as state graphs. Nodes are agents or tools; edges define handoffs. Supports cycles, persistence, and streaming.\"\n  }\n]",
+          "tool_call_id": "call_xZWQmw50t6xsKCMgti7yQbv6"
+        },
+        {
+          "role": "tool",
+          "content": {
+            "type": "function",
+            "function": {
+              "name": "web_search",
+              "description": "Search the web for a query. Returns up to 3 results as JSON with\n    title, url, and snippet fields.",
+              "parameters": {
+                "properties": {
+                  "query": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "query"
+                ],
+                "type": "object"
+              }
+            }
+          }
+        }
+      ],
+      "output": {
+        "role": "assistant",
+        "content": "I was unable to find relevant information on the specific challenges, communication protocols, and metrics related to observability in multi-agent systems in the conducted searches. The results primarily pointed to resources about Langfuse, OpenTelemetry, and LangGraph which focus more on tracing and modeling rather than directly addressing your queries.\n\nTo gather more precise information, you might consider refining the queries or exploring academic papers, technical reports, or specialized databases in multi-agent systems and observability. If you'd like, I can help refine the search approach or suggest alternative queries.",
+        "additional_kwargs": {
+          "refusal": null
+        }
+      },
+      "level": "DEFAULT",
+      "status_message": null
+    },
+    {
+      "span_id": "af591678798c743b",
+      "parent_span_id": "fcdabdd8618fe9fc",
+      "name": "writer",
+      "kind": "CHAIN",
+      "start_time": "2026-07-20T15:53:35.371000+00:00",
+      "end_time": "2026-07-20T15:53:36.972000+00:00",
+      "duration_ms": 1601.0,
+      "model": null,
+      "tokens": null,
+      "input": {
+        "topic": "multi-agent observability",
+        "run_id": "corpus-03",
+        "plan": "Research Plan: Multi-Agent Observability\n\n1. Question: What are the key challenges in achieving observability in multi-agent systems?\n   Suggested Search Query: \"challenges in multi-agent system observability\"\n\n2. Question: How do different communication protocols impact observability among agents in a multi-agent system?\n   Suggested Search Query: \"communication protocols multi-agent systems observability\"\n\n3. Question: What are the current metrics and frameworks used to evaluate observability in multi-agent environments?\n   Suggested Search Query: \"metrics frameworks observability multi-agent systems\"",
+        "findings": "I was unable to find relevant information on the specific challenges, communication protocols, and metrics related to observability in multi-agent systems in the conducted searches. The results primarily pointed to resources about Langfuse, OpenTelemetry, and LangGraph which focus more on tracing and modeling rather than directly addressing your queries.\n\nTo gather more precise information, you might consider refining the queries or exploring academic papers, technical reports, or specialized databases in multi-agent systems and observability. If you'd like, I can help refine the search approach or suggest alternative queries.",
+        "usage": {
+          "prompt_tokens": 3615,
+          "completion_tokens": 303,
+          "total_tokens": 3918
+        }
+      },
+      "output": {
+        "brief": "- There is a lack of specific information on the challenges and metrics related to observability in multi-agent systems, as current resources mainly focus on tracing and modeling rather than the specific queries of interest (Source: Research findings, N/A).\n- Resources such as Langfuse, OpenTelemetry, and LangGraph primarily address concepts of tracing and modeling, which may not directly inform the observability aspects of multi-agent systems (Source: Research findings, N/A).\n- For more accurate insights, it may be beneficial to explore academic papers, technical reports, or specialized databases that concentrate on multi-agent systems and observability (Source: Research findings, N/A).",
+        "brief_path": "/home/john/fable5/observability_practice/agent-observability-lab/data/briefs/corpus-03.md",
+        "usage": {
+          "prompt_tokens": 3805,
+          "completion_tokens": 433,
+          "total_tokens": 4238
+        }
+      },
+      "level": "DEFAULT",
+      "status_message": null
+    },
+    {
+      "span_id": "6ae6dd4eaeafdd62",
+      "parent_span_id": "af591678798c743b",
+      "name": "ChatOpenAI",
+      "kind": "GENERATION",
+      "start_time": "2026-07-20T15:53:35.372000+00:00",
+      "end_time": "2026-07-20T15:53:36.971000+00:00",
+      "duration_ms": 1599.0,
+      "model": "gpt-4o-mini-2024-07-18",
+      "tokens": {
+        "prompt": 190,
+        "completion": 130,
+        "total": 320
+      },
+      "input": [
+        {
+          "role": "system",
+          "content": "You are the Writer agent. From the research findings, write a brief on the topic as exactly 3 markdown bullet points. Every bullet must end with its source in the form (Source: <title>, <url>), using only sources that appear in the findings. Output only the 3 bullets."
+        },
+        {
+          "role": "user",
+          "content": "Topic: multi-agent observability\n\nResearch findings:\nI was unable to find relevant information on the specific challenges, communication protocols, and metrics related to observability in multi-agent systems in the conducted searches. The results primarily pointed to resources about Langfuse, OpenTelemetry, and LangGraph which focus more on tracing and modeling rather than directly addressing your queries.\n\nTo gather more precise information, you might consider refining the queries or exploring academic papers, technical reports, or specialized databases in multi-agent systems and observability. If you'd like, I can help refine the search approach or suggest alternative queries."
+        }
+      ],
+      "output": {
+        "role": "assistant",
+        "content": "- There is a lack of specific information on the challenges and metrics related to observability in multi-agent systems, as current resources mainly focus on tracing and modeling rather than the specific queries of interest (Source: Research findings, N/A).\n- Resources such as Langfuse, OpenTelemetry, and LangGraph primarily address concepts of tracing and modeling, which may not directly inform the observability aspects of multi-agent systems (Source: Research findings, N/A).\n- For more accurate insights, it may be beneficial to explore academic papers, technical reports, or specialized databases that concentrate on multi-agent systems and observability (Source: Research findings, N/A).",
+        "additional_kwargs": {
+          "refusal": null
+        }
+      },
+      "level": "DEFAULT",
+      "status_message": null
+    },
+    {
+      "span_id": "09b45021e573f5a2",
+      "parent_span_id": "af591678798c743b",
+      "name": "save_brief",
+      "kind": "TOOL",
+      "start_time": "2026-07-20T15:53:36.971000+00:00",
+      "end_time": "2026-07-20T15:53:36.972000+00:00",
+      "duration_ms": 1.0,
+      "model": null,
+      "tokens": null,
+      "input": {
+        "text": "- There is a lack of specific information on the challenges and metrics related to observability in multi-agent systems, as current resources mainly focus on tracing and modeling rather than the specific queries of interest (Source: Research findings, N/A).\n- Resources such as Langfuse, OpenTelemetry, and LangGraph primarily address concepts of tracing and modeling, which may not directly inform the observability aspects of multi-agent systems (Source: Research findings, N/A).\n- For more accurate insights, it may be beneficial to explore academic papers, technical reports, or specialized databases that concentrate on multi-agent systems and observability (Source: Research findings, N/A)."
+      },
+      "output": "/home/john/fable5/observability_practice/agent-observability-lab/data/briefs/corpus-03.md",
+      "level": "DEFAULT",
+      "status_message": null
+    }
+  ]
+}

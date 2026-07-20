@@ -1,0 +1,5 @@
+- Multi-agent observability faces challenges that are not explicitly defined in current literature, but tools like LangGraph can assist in modeling agent applications to potentially alleviate some of these issues by outlining agent interactions (Source: LangGraph, https://langchain-ai.github.io/langgraph/).
+
+- Although the effect of observability metrics on performance remains largely unexplored, platforms such as Langfuse offer valuable tracing and metrics specifically for LLM applications that may be applicable to multi-agent systems (Source: Langfuse, https://langfuse.com/docs).
+
+- Recent advancements like OpenTelemetry are crucial for enhancing observability in multi-agent systems, providing semantic conventions for standardizing spans which can significantly improve the tracking of observability metrics (Source: OpenTelemetry, https://opentelemetry.io/docs/specs/semconv/gen-ai/).

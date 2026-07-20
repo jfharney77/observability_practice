@@ -1,0 +1,11 @@
+{
+  "metric": "instruction_adherence",
+  "criterion": "The brief follows the Writer agent's instructions: exactly three markdown bullet points, each ending with a citation in the form (Source: <title>, <url>) with a real title and a real URL filled in.",
+  "judge_model": "gpt-4o",
+  "steps": [
+    "Step 1: Count the number of markdown bullet points in the brief. If there are exactly three bullet points, proceed to the next step. If not, assign a score of 1.",
+    "Step 2: Check that each bullet point ends with a citation in the form (Source: <title>, <url>). If all bullet points have citations in the correct format, proceed to the next step. If not, assign a score of 2.",
+    "Step 3: Verify that each citation contains a real title and a real URL. Cross-reference the titles and URLs with the provided evidence. If all citations are valid and match the evidence, assign a score of 5. If one citation is incorrect, assign a score of 3. If more than one citation is incorrect, assign a score of 2."
+  ],
+  "criterion_sha": "1f9e0fc4"
+}

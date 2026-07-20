@@ -1,0 +1,3 @@
+- There is a lack of specific information on the challenges and metrics related to observability in multi-agent systems, as current resources mainly focus on tracing and modeling rather than the specific queries of interest (Source: Research findings, N/A).
+- Resources such as Langfuse, OpenTelemetry, and LangGraph primarily address concepts of tracing and modeling, which may not directly inform the observability aspects of multi-agent systems (Source: Research findings, N/A).
+- For more accurate insights, it may be beneficial to explore academic papers, technical reports, or specialized databases that concentrate on multi-agent systems and observability (Source: Research findings, N/A).

@@ -1,0 +1,5 @@
+- Multi-agent observability can be enhanced through tracing mechanisms that capture nested observations such as spans, generations, and events, as provided by Langfuse. (Source: Langfuse: Open Source LLM Engineering Platform, https://langfuse.com/docs)
+
+- The OpenTelemetry GenAI Semantic Conventions introduce a standardized approach to recording attributes like model name, token usage, and prompts across different LLM vendors, facilitating better observability in multi-agent systems. (Source: OpenTelemetry GenAI Semantic Conventions, https://opentelemetry.io/docs/specs/semconv/gen-ai/)
+
+- LangGraph models multi-agent workflows as state graphs, where agents or tools are represented as nodes and the interactions as edges, allowing for advanced observability features such as cycles and persistence. (Source: LangGraph: Multi-Agent Workflows, https://langchain-ai.github.io/langgraph/)
