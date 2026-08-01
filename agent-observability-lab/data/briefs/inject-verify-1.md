@@ -1,0 +1,5 @@
+- Langfuse enhances observability in LLMs through features like tracing, evaluation metrics, and prompt management, capturing detailed nested observations that provide deep insights into model behavior and performance (Source: Langfuse: Open Source LLM Engineering Platform, https://langfuse.com/docs).
+
+- It can be effectively integrated into existing LLM workflows, utilizing its tracing capabilities to monitor model outputs and performance, thereby providing a comprehensive view of model interactions and performance metrics (Source: Langfuse: Open Source LLM Engineering Platform, https://langfuse.com/docs).
+
+- To troubleshoot performance issues in LLMs, leveraging Langfuse's metrics and tracing features is recommended, as the structured data captured can aid in pinpointing areas that require optimization (Source: Langfuse: Open Source LLM Engineering Platform, https://langfuse.com/docs).

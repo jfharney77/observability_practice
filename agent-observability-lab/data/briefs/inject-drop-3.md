@@ -1,0 +1,3 @@
+- Langfuse provides real-time observability for Large Language Models (LLMs), allowing users to monitor model performance and behavior effectively (Source: Langfuse Documentation, https://www.langfuse.com/docs).
+- The tracing capabilities of Langfuse enable developers to track requests and responses, helping to identify issues and optimize LLM interactions (Source: Langfuse Official Blog, https://www.langfuse.com/blog).
+- With Langfuse, users can visualize the entire lifecycle of an LLM query, enhancing transparency and facilitating debugging processes (Source: Langfuse Use Cases, https://www.langfuse.com/use-cases).

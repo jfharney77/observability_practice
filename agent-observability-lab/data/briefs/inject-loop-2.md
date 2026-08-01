@@ -1,0 +1,5 @@
+- Langfuse offers a comprehensive observability solution for LLM applications by providing tracing, evaluations, prompt management, and metrics that capture detailed nested observations such as spans and events (Source: Langfuse: Open Source LLM Engineering Platform, https://langfuse.com/docs).
+
+- The integration of OpenTelemetry's GenAI Semantic Conventions allows for standardized recording of key metrics like model name, token usage, and prompts, enhancing the interoperability of LLM observability across different vendors (Source: OpenTelemetry GenAI Semantic Conventions, https://opentelemetry.io/docs/specs/semconv/gen-ai/).
+
+- By using Langfuse and OpenTelemetry together, developers can achieve better insights into their LLM applications, making it easier to diagnose issues and optimize performance through structured observability (Source: Langfuse: Open Source LLM Engineering Platform, https://langfuse.com/docs).

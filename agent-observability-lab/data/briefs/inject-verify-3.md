@@ -1,0 +1,5 @@
+- Langfuse enhances LLM observability by offering features like tracing, evaluations, prompt management, and metrics, which facilitate comprehensive monitoring and analysis through nested observations such as spans and events. (Source: [Langfuse: Open Source LLM Engineering Platform](https://langfuse.com/docs))
+
+- The tracing capabilities of Langfuse significantly improve debugging and performance monitoring in production environments by capturing detailed telemetry data, including standardized spans for model names, token usage, and prompts. (Source: [OpenTelemetry GenAI Semantic Conventions](https://opentelemetry.io/docs/specs/semconv/gen-ai/))
+
+- Best practices for implementing Langfuse tracing involve integrating its capabilities into LLM workflows and utilizing the standardized telemetry to establish clear monitoring protocols for effective observability and maintenance of LLM systems. (Source: [Langfuse: Open Source LLM Engineering Platform](https://langfuse.com/docs))
