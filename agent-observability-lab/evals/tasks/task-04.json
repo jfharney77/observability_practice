@@ -1,0 +1,30 @@
+{
+  "task_id": "task-04",
+  "name": "update-two-fields",
+  "prompt": "For my order 5, I'd like to switch the item to 'HD webcam' and make the quantity 2.",
+  "seed_rows": [
+    [1, "laptop", 1, "pending"],
+    [2, "monitor", 2, "pending"],
+    [3, "keyboard", 1, "pending"],
+    [4, "mouse", 3, "pending"],
+    [5, "webcam", 1, "pending"],
+    [6, "headset", 1, "shipped"],
+    [7, "laptop stand", 1, "shipped"],
+    [8, "desk lamp", 2, "delivered"],
+    [9, "usb cable", 4, "delivered"],
+    [10, "docking station", 1, "pending"]
+  ],
+  "expected_rows": [
+    [1, "laptop", 1, "pending"],
+    [2, "monitor", 2, "pending"],
+    [3, "keyboard", 1, "pending"],
+    [4, "mouse", 3, "pending"],
+    [5, "HD webcam", 2, "pending"],
+    [6, "headset", 1, "shipped"],
+    [7, "laptop stand", 1, "shipped"],
+    [8, "desk lamp", 2, "delivered"],
+    [9, "usb cable", 4, "delivered"],
+    [10, "docking station", 1, "pending"]
+  ],
+  "must_say": null
+}

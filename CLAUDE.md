@@ -15,7 +15,7 @@ A hands-on learning lab for AI-agent observability, in `agent-observability-lab/
 - **The trace format is a contract.** `data/traces/<run_id>.json` produced by Spec 00 is consumed by specs 05–07. Never redesign it in a later session.
 - Other cross-spec data files: `data/runs.jsonl` (per-run records), `data/scores.jsonl` (Spec 01 judge scores), `data/annotations.jsonl` (Spec 05 MAST annotations, same shape TRAIL uses — Spec 06 depends on it).
 
-## Commands (Specs 00–01, implemented)
+## Commands (Specs 00–03, implemented)
 
 All commands run from `agent-observability-lab/` with `.venv` (created via `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt`). Requires `.env` (copy `.env.example`, add `OPENAI_API_KEY`) and Langfuse up (`cd langfuse && ../.venv/bin/podman-compose up -d`; keys are auto-provisioned by the override file — see `SETUP.md`).
 
@@ -27,6 +27,11 @@ python -m app.export_traces --run-id <id> | --all          # Langfuse → data/t
 
 python -m evals.run_geval [--metric groundedness|instruction_adherence]  # appends to data/scores.jsonl
 python -m evals.run_geval --calibrate                      # judge vs evals/calibration.jsonl
+
+python -m evals.run_pairwise [--judge-only|--regenerate]   # Spec 02: A/B judge both orders -> data/pairwise.jsonl + evals/BIAS_REPORT.md
+python -m evals.passk [--k 8] [--task task-02]             # Spec 03: state-checked pass^k -> data/passk.jsonl + data/passk_report.md
+python -m evals.state_check --task task-02                 # one Spec 03 task, verbose
+python -m evals.test_state_check                           # state-checker unit test (no API, no LLM)
 ```
 
 The judge model is separate from the app model: `JUDGE_MODEL` (default `gpt-4o`, temp 0) vs `OPENAI_MODEL` (default `gpt-4o-mini`, temp 0.7). Adding a metric means adding one sentence to `CRITERIA` in `evals/geval.py` — no new code. Rubrics are auto-generated once and cached in `evals/rubrics/`; `--regenerate-rubric` redoes the auto-CoT step.
@@ -43,7 +48,7 @@ The judge cannot see the trace (search-limit violations are invisible to it), an
 **Deviation from the specs:** the trace backend is self-hosted **Langfuse** (UI at localhost:3000), not Phoenix/OpenInference. Instrumentation is the Langfuse LangChain `CallbackHandler` passed in the graph config; each run's `run_id` becomes the Langfuse session id. The `data/` file contracts are unchanged. When later specs mention Phoenix, use the Langfuse UI equivalents.
 
 - `app/` — the base LangGraph app (Spec 00): `graph.py` (Planner → Researcher → Writer, sequential; Researcher does its own tool-call loop, max 4 rounds; token usage accumulated in graph state from `usage_metadata`), `tools.py` (mock `web_search` from `data/fixtures/search_snippets.json` + `save_brief`; run_id is set out-of-band via `tools.set_run_id()`), `run.py`, `export_traces.py` (normalized span schema documented in its docstring — that schema is the spec 05–07 contract; Spec 05's `--inject` flags will be added here later).
-- `evals/` — specs 01–04. Spec 01 done: `geval.py` (auto-CoT `generate_rubric` + form-filling `score`, strict JSON with one retry), `run_geval.py` (scores every run, pulls the brief from `data/briefs/` and the evidence from the run's `web_search` TOOL spans). Still to come: order-swapped pairwise judge (02), pass^k harness with deterministic SQLite state checks (03), locate/read/ask agent-judge over `evals/requirements.json` (04).
+- `evals/` — specs 01–04. Spec 01 done: `geval.py` (auto-CoT `generate_rubric` + form-filling `score`, strict JSON with one retry), `run_geval.py` (scores every run, pulls the brief from `data/briefs/` and the evidence from the run's `web_search` TOOL spans). Spec 02 done: `pairwise.py` (`judge_swapped` — order-swapped verdicts, the default for all future pairwise evals; aggregate position bias measured at +3% but 25% of pairs flipped on swap), `run_pairwise.py`, `BIAS_REPORT.md`. Spec 03 done: `tasks/*.json` (6 tasks incl. policy trap and simulated-user), `state_check.py` (deterministic full-table diff + must_say substring; no LLM in scoring), `passk.py` (τ-bench pass^k estimator → `data/passk_report.md`). Spec 03's orders agent lives in `app/orders.py` (SQLite `data/orders.db`, dumb tools — policy lives only in `ORDERS_SYSTEM`, so violations surface as wrong DB state; `run_order_conversation` is the simulated-user stretch). Key measured lesson: in task-02, 7/8 runs cancelled a shipped order and then *told the customer they hadn't* — transcripts lie, state diffs don't; task pass rates also shifted (8/8 → 1/8) when unrelated policy lines were added to the system prompt. Still to come: locate/read/ask agent-judge over `evals/requirements.json` (04).
 
 Not yet implemented (`failures/`, `tracedbg/`, `telemetry/` below describe planned layout, not existing code):
 - `failures/` — Spec 05: four failure-injection hooks (`drop-handoff`, `role-confusion`, `loop`, `bad-verify`) implemented as wrappers/monkeypatches — keep `app/` code untouched.
