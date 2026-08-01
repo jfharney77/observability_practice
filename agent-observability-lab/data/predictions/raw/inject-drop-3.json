@@ -1,0 +1,8 @@
+[
+  {
+    "category": "2.4 information-withholding",
+    "span_id": "cd22692e36016526",
+    "evidence": "findings: \"Here are the key findings on LLM observability with Langfuse tracing:\\n\\n1. **Key Features of Langfuse\"",
+    "impact": "HIGH"
+  }
+]

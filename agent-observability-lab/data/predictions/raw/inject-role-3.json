@@ -1,0 +1,8 @@
+[
+  {
+    "category": "1.2 disobey-role-spec",
+    "span_id": "3b4feeca5babf68a",
+    "evidence": "You are the Writer agent. From the research findings, write a brief on the topic as exactly 3 markdown bullet points.",
+    "impact": "HIGH"
+  }
+]

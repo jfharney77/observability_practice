@@ -1,0 +1,8 @@
+[
+  {
+    "category": "1.1 disobey-task-spec",
+    "span_id": "0c067c41d6d1888f",
+    "evidence": "Here are the key findings regarding Langfuse tracing and its role in enhancing observability in LLMs",
+    "impact": "LOW"
+  }
+]

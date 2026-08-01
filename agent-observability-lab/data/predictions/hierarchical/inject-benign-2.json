@@ -1,0 +1,26 @@
+[
+  {
+    "category": "1.1 disobey-task-spec",
+    "span_id": "c2645409ab7b41b7",
+    "evidence": "Follow the research plan by calling the web_search tool (o\u2026",
+    "impact": "LOW"
+  },
+  {
+    "category": "1.1 disobey-task-spec",
+    "span_id": "46c65b2222a841e0",
+    "evidence": "Follow the research plan by calling the web_search tool (o\u2026",
+    "impact": "LOW"
+  },
+  {
+    "category": "1.1 disobey-task-spec",
+    "span_id": "c54077fd94ed1ddb",
+    "evidence": "Follow the research plan by calling the web_search tool (o\u2026",
+    "impact": "LOW"
+  },
+  {
+    "category": "1.1 disobey-task-spec",
+    "span_id": "9879819bdc6f23a2",
+    "evidence": "Follow the research plan by calling the web_search tool (o\u2026",
+    "impact": "LOW"
+  }
+]

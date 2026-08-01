@@ -1,0 +1,8 @@
+[
+  {
+    "category": "1.1 disobey-task-spec",
+    "span_id": "9f3cd0d169ddf23d",
+    "evidence": "Follow the research plan by calling the web_search tool (one query at a time, at most 4 searches total).",
+    "impact": "LOW"
+  }
+]

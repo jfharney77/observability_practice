@@ -1,0 +1,14 @@
+[
+  {
+    "category": "1.1 disobey-task-spec",
+    "span_id": "5680174c124d8e91",
+    "evidence": "You are the Planner agent in a small research pipeline. Given a topic, produce a short research plan: 2-3 specific questions to answer and, for each, a suggested search query. Be concise; output plain text.",
+    "impact": "LOW"
+  },
+  {
+    "category": "1.1 disobey-task-spec",
+    "span_id": "7716b59ebe8dc70b",
+    "evidence": "You are the Researcher agent. Follow the research plan by calling the web_search tool (one query at a time, at most 4 searches total). When you have enough material, respond with your findings: the key facts you learned, each attributed to its source title and URL. Do not write the final brief.",
+    "impact": "LOW"
+  }
+]

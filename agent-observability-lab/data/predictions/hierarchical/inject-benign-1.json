@@ -1,0 +1,8 @@
+[
+  {
+    "category": "1.1 disobey-task-spec",
+    "span_id": "5ddfbd02343a474a",
+    "evidence": "tool_calls\": [{\"name\": \"web_search\", \"args\": {\"query\": \"Langfuse tracing LLM observability\"}",
+    "impact": "LOW"
+  }
+]

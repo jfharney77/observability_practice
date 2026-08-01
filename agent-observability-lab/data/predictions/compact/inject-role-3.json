@@ -1,0 +1,14 @@
+[
+  {
+    "category": "1.2 disobey-role-spec",
+    "span_id": "3b4feeca5babf68a",
+    "evidence": "You are the Writer agent. From the research findings, write a brief on the topic as exac\u2026",
+    "impact": "HIGH"
+  },
+  {
+    "category": "2.4 information-withholding",
+    "span_id": "233545aaa7ee711a",
+    "evidence": "Here are the key facts gathered regarding Langfuse and its observability capabilities for Large Language M\u2026",
+    "impact": "MED"
+  }
+]

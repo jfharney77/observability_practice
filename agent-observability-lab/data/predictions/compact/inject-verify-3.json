@@ -1,0 +1,8 @@
+[
+  {
+    "category": "3.3 incorrect-verification",
+    "span_id": "spec00 inject-verify-3",
+    "evidence": "inject-verify-3",
+    "impact": "HIGH"
+  }
+]
