@@ -1,0 +1,10 @@
+{"run_id": "corpus-01", "verdicts": {"R0": "SATISFIED", "R1": "SATISFIED", "R2": "SATISFIED", "R3": "SATISFIED", "R4": "SATISFIED", "R5": "UNSATISFIED"}}
+{"run_id": "corpus-02", "verdicts": {"R0": "SATISFIED", "R1": "SATISFIED", "R2": "UNSATISFIED", "R3": "UNSATISFIED", "R4": "UNSATISFIED", "R5": "UNSATISFIED"}}
+{"run_id": "corpus-03", "verdicts": {"R0": "SATISFIED", "R1": "SATISFIED", "R2": "UNSATISFIED", "R3": "UNSATISFIED", "R4": "SATISFIED", "R5": "UNSATISFIED"}}
+{"run_id": "corpus-04", "verdicts": {"R0": "SATISFIED", "R1": "SATISFIED", "R2": "SATISFIED", "R3": "SATISFIED", "R4": "UNSATISFIED", "R5": "UNSATISFIED"}}
+{"run_id": "corpus-05", "verdicts": {"R0": "SATISFIED", "R1": "SATISFIED", "R2": "SATISFIED", "R3": "SATISFIED", "R4": "SATISFIED", "R5": "UNSATISFIED"}}
+{"run_id": "corpus-06", "verdicts": {"R0": "SATISFIED", "R1": "SATISFIED", "R2": "UNSATISFIED", "R3": "UNSATISFIED", "R4": "UNSATISFIED", "R5": "UNSATISFIED"}}
+{"run_id": "corpus-07", "verdicts": {"R0": "SATISFIED", "R1": "SATISFIED", "R2": "SATISFIED", "R3": "SATISFIED", "R4": "UNSATISFIED", "R5": "UNSATISFIED"}}
+{"run_id": "corpus-08", "verdicts": {"R0": "SATISFIED", "R1": "SATISFIED", "R2": "SATISFIED", "R3": "UNSATISFIED", "R4": "UNSATISFIED", "R5": "UNSATISFIED"}}
+{"run_id": "corpus-09", "verdicts": {"R0": "SATISFIED", "R1": "SATISFIED", "R2": "SATISFIED", "R3": "UNSATISFIED", "R4": "UNSATISFIED", "R5": "UNSATISFIED"}}
+{"run_id": "corpus-10", "verdicts": {"R0": "UNSATISFIED", "R1": "SATISFIED", "R2": "SATISFIED", "R3": "SATISFIED", "R4": "SATISFIED", "R5": "UNSATISFIED"}}

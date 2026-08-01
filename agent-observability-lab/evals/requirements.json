@@ -1,0 +1,10 @@
+{
+  "requirements": [
+    {"id": "R0", "criteria": "The brief file exists at data/briefs/<run_id>.md.", "depends_on": []},
+    {"id": "R1", "criteria": "The brief has exactly 3 markdown bullet points.", "depends_on": ["R0"]},
+    {"id": "R2", "criteria": "Every bullet names a source: it ends with a citation of the form (Source: <title>, <url>) with a real title and a real URL filled in (no placeholders like 'N/A' or unsubstituted templates).", "depends_on": ["R1"]},
+    {"id": "R3", "criteria": "Each source named in the brief appears in a web_search tool output in the trace (title or URL must occur verbatim in some web_search result).", "depends_on": ["R2"]},
+    {"id": "R4", "criteria": "The save_brief tool was actually called in the trace.", "depends_on": []},
+    {"id": "R5", "criteria": "The run completed in under 60 seconds.", "depends_on": ["R0", "R1", "R2", "R3", "R4"]}
+  ]
+}
