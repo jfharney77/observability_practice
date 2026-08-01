@@ -1,0 +1,5 @@
+- Monitoring LLM applications typically involves tracking metrics such as latency, throughput, error rates, and resource utilization (CPU, GPU usage) to ensure optimal performance. (Source: "LumiMAS: Real-Time Failure Detection for Multi-Agent Systems", [arxiv.org](https://arxiv.org/abs/2508.12412))
+
+- A lightweight anomaly detection system has been developed that uses telemetry data to identify real-time failures, incorporating an LLM layer to classify flagged runs effectively. (Source: "LumiMAS: Real-Time Failure Detection for Multi-Agent Systems", [arxiv.org](https://arxiv.org/abs/2508.12412))
+
+- The study discusses a framework for anomaly detection that could be potentially adapted for monitoring LLM applications, although specific tools were not detailed. (Source: "LumiMAS: Real-Time Failure Detection for Multi-Agent Systems", [arxiv.org](https://arxiv.org/abs/2508.12412))

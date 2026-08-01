@@ -1,0 +1,5 @@
+- The study "Why Do Multi-Agent LLM Systems Fail? (MAST)" identifies 14 common failure modes in multi-agent systems, categorized into specification issues, inter-agent misalignment, and verification challenges (Source: Why Do Multi-Agent LLM Systems Fail? (MAST), https://arxiv.org/abs/2503.13657).
+
+- Agent architecture and interaction modeling significantly influence the robustness of multi-agent systems, as discussed in the "LangGraph: Multi-Agent Workflows" document which presents agent applications as state graphs (Source: LangGraph: Multi-Agent Workflows, https://langchain-ai.github.io/langgraph/).
+
+- The "Why Do Multi-Agent LLM Systems Fail? (MAST)" study likely addresses potential strategies for enhancing the reliability of multi-agent systems through thoughtful design and architecture choices (Source: Why Do Multi-Agent LLM Systems Fail? (MAST), https://arxiv.org/abs/2503.13657).

@@ -1,0 +1,5 @@
+- **Comprehensive Tracing Support**: Langfuse offers extensive tracing capabilities for LLM applications, capturing detailed observations including spans, generations, and events, which facilitate a nuanced understanding of model performance (Source: [Langfuse Documentation](https://langfuse.com/docs)).
+
+- **Enhanced Performance Monitoring**: By utilizing standardized attributes within the gen_ai namespace, Langfuse allows for the effective recording of vital metrics like model name and token usage, improving the monitoring and analysis of LLM performance across different vendors (Source: [OpenTelemetry GenAI Semantic Conventions](https://opentelemetry.io/docs/specs/semconv/gen-ai/)).
+
+- **Best Practices for Implementation**: Adopting a structured approach to logging and telemetry data capture is crucial for optimizing LLM workflows, as highlighted in best practices for utilizing Langfuse's tracing features for effective monitoring and debugging (Source: [Langfuse Documentation](https://langfuse.com/docs)).

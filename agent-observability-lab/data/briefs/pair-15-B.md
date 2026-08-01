@@ -1,0 +1,5 @@
+- **Methodologies for Quantifying Judge Bias**: Techniques such as order swapping with consistency filtering are employed to identify and mitigate biases like position and verbosity bias, ensuring fairer outcomes in pairwise evaluations. [Source: Judging LLM-as-a-Judge with MT-Bench, https://arxiv.org/abs/2306.05685]
+
+- **Impact of Judge Bias in Evaluations**: Biases can significantly influence evaluation results across diverse fields, including sports, art, and academic peer review, highlighting the need for robust methodologies to enhance evaluation accuracy. [Source: G-Eval: NLG Evaluation using GPT-4, https://arxiv.org/abs/2303.16634]
+
+- **Statistical Techniques to Mitigate Judge Bias**: Addressing biases through methods like order swapping is crucial for maintaining fairness and accuracy in evaluations, reinforcing the importance of statistical techniques in the evaluation process. [Source: Judging LLM-as-a-Judge with MT-Bench, https://arxiv.org/abs/2306.05685]

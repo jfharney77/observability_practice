@@ -1,0 +1,3 @@
+- Solar PV is leading the charge in global electricity capacity additions, largely due to decreasing module costs and favorable policies supporting its adoption (Source: IEA Renewables Report, https://www.iea.org/reports/renewables).  
+- The expansion of solar energy is a key component in the transition to renewable climate solutions, highlighting its significance in reducing greenhouse gas emissions (Source: IEA Renewables Report, https://www.iea.org/reports/renewables).  
+- Continued investment in solar technology is essential for achieving global climate goals and ensuring energy security in the face of climate change challenges (Source: IEA Renewables Report, https://www.iea.org/reports/renewables).  

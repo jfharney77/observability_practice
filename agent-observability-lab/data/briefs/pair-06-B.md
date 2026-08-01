@@ -1,0 +1,5 @@
+- **Position Bias Definition**: Position bias refers to the influence of the order of options in pairwise evaluations, where evaluators may prefer one model purely based on its position, overshadowing actual performance differences.
+
+- **Impact on MT-Bench Evaluations**: The MT-Bench framework, which utilizes large language models as judges, is vulnerable to position bias, potentially leading to skewed evaluation outcomes; methodologies like order swapping and consistency filtering are employed to mitigate this issue.
+
+- **Mitigation Strategies**: Effective strategies to reduce position bias include order swapping, where the positions of options are alternated in evaluations, coupled with consistency filtering to ensure that evaluators' judgments reflect model performance rather than positional influence.

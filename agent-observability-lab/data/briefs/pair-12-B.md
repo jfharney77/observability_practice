@@ -1,0 +1,3 @@
+- OpenTelemetry provides a standardized framework for instrumentation, allowing developers to capture and manage observability data, including spans, generations, and events in LLM applications through tools like Langfuse.
+- The OpenTelemetry GenAI Semantic Conventions establish a consistent approach to recording attributes such as model name, token usage, and prompts, enhancing interoperability across different vendors' implementations.
+- By utilizing OpenTelemetry for observability, developers can gain deeper insights into the performance and behavior of their LLM applications, facilitating better monitoring and troubleshooting.

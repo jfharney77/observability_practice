@@ -1,0 +1,3 @@
+- LumiMAS introduces a lightweight anomaly detection system that identifies failures in multi-agent systems in real-time, leveraging benign telemetry data for swift detection.
+- The system incorporates a specialized layer utilizing a large language model (LLM) to classify only those runs that have been flagged as anomalous.
+- This approach allows for rapid identification and classification of anomalies, enhancing the reliability and stability of production applications utilizing LLMs.

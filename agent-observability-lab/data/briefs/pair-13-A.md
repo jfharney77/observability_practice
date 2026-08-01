@@ -1,0 +1,5 @@
+- Agent handoff failures in multi-agent orchestration can stem from various issues such as specification problems, inter-agent misalignment, and verification challenges, as identified in the study "Why Do Multi-Agent LLM Systems Fail? (MAST)" (Source: Why Do Multi-Agent LLM Systems Fail? (MAST), https://arxiv.org/abs/2503.13657).
+
+- Effective communication strategies are essential for improving inter-agent coordination and reducing the likelihood of handoff failures, highlighting the importance of communication in multi-agent systems (Source: Why Do Multi-Agent LLM Systems Fail? (MAST), https://arxiv.org/abs/2503.13657).
+
+- The "LangGraph: Multi-Agent Workflows" emphasizes the need for defining effective metrics to evaluate agent handoff effectiveness, which is crucial for enhancing agent interactions and overall system performance (Source: LangGraph: Multi-Agent Workflows, https://langchain-ai.github.io/langgraph/).

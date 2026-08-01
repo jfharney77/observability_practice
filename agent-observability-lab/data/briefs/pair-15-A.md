@@ -1,0 +1,5 @@
+- The study **"Judging LLM-as-a-Judge with MT-Bench"** identifies several biases in judge evaluations, including position bias, verbosity bias, and self-enhancement bias, which can significantly affect pairwise evaluation outcomes. (Source: Judging LLM-as-a-Judge with MT-Bench, https://arxiv.org/abs/2306.05685).
+
+- Mitigation strategies for biases, such as order swapping and consistency filtering, are discussed in the same study, suggesting statistical approaches to assess and control bias in evaluations. (Source: Judging LLM-as-a-Judge with MT-Bench, https://arxiv.org/abs/2306.05685).
+
+- Although specific tools for detecting bias in judicial decision-making were not found, the findings from **"Judging LLM-as-a-Judge with MT-Bench"** imply the use of frameworks that can help evaluate biases in judge assessments within automated systems. (Source: Judging LLM-as-a-Judge with MT-Bench, https://arxiv.org/abs/2306.05685).

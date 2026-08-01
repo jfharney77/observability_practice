@@ -1,0 +1,5 @@
+- The OpenTelemetry framework establishes semantic conventions that standardize observability data, particularly for LLM spans, which helps unify data collection across different vendors (Source: OpenTelemetry GenAI Semantic Conventions, https://opentelemetry.io/docs/specs/semconv/gen-ai/).
+
+- Developers are encouraged to adhere to standardized practices in the OpenTelemetry documentation for effective data collection, including the correct implementation of spans and attributes (Source: OpenTelemetry GenAI Semantic Conventions, https://opentelemetry.io/docs/specs/semconv/gen-ai/).
+
+- Best practices for optimizing observability with OpenTelemetry involve using tracing and effectively managing metrics, as illustrated by Langfuse's tools for capturing nested observations, enhancing data granularity (Source: Langfuse: Open Source LLM Engineering Platform, https://langfuse.com/docs).

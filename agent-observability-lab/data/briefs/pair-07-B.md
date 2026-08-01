@@ -1,0 +1,3 @@
+- **Definition of pass^k**: The pass^k metric measures agent reliability by evaluating success across k independent trials, providing a clear indication of task performance consistency within the tau-bench framework.  
+- **Evaluation of Agent Performance using tau-bench**: Tau-bench utilizes the pass^k metric for structured benchmarking, enabling the assessment of agent reliability and effectiveness in completing tasks consistently across multiple trials.  
+- **Current Benchmarks and Results**: Benchmarks within tau-bench focus on deterministic evaluations, ensuring agents are tested under identical conditions; however, specific results from these evaluations were not detailed in available sources.  

@@ -1,0 +1,3 @@
+- The "tau-bench" framework introduces the pass^k metric for evaluating agent consistency by assessing success across multiple independent trials of the same task, providing a systematic approach for performance evaluations. 
+- Although specific findings on environmental impacts on reliability were scarce, the literature suggests that accommodating various application states in agent modeling is crucial for ensuring reliable benchmarks.
+- Best practices for reliable benchmarks emphasize rigorous testing and modeling practices to identify failure modes in multi-agent systems, highlighting the need for thorough evaluations under diverse conditions.

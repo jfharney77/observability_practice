@@ -1,0 +1,3 @@
+- **Health Benefits**: Moderate coffee consumption (3-4 cups/day) is linked to a reduced risk of various chronic diseases, as highlighted in a comprehensive review of observational studies.  
+- **Risks of Excess**: While moderate intake is beneficial, excessive caffeine consumption may result in negative health effects, though specific risks were not detailed in the available sources.  
+- **Population-Specific Effects**: The review lacks specific information on the impact of caffeine on pregnant women, children, and the elderly, indicating a need for more targeted research in these areas.

@@ -1,0 +1,5 @@
+- The methodology of pass^k measures agent reliability by assessing success across k independent trials of the same task within the tau-bench framework, which evaluates agents based on deterministic checks of their final database states. (Source: "tau-bench: Benchmarking Tool-Agent-User Interaction", [tau-bench paper](https://arxiv.org/abs/2406.12045)).
+
+- Tau-bench has been employed in various studies to systematically score agent performance and evaluate reliability, including examining failure modes in multi-agent systems and challenges in agent interaction and task completion. (Source: "tau-bench: Benchmarking Tool-Agent-User Interaction", [tau-bench paper](https://arxiv.org/abs/2406.12045)).
+
+- While pass^k offers advantages such as a structured approach to measuring success rates and identifying reliable performance patterns, it also faces limitations related to task complexity variability and the necessity for well-defined tasks for fair assessments. (Source: "tau-bench: Benchmarking Tool-Agent-User Interaction", [tau-bench paper](https://arxiv.org/abs/2406.12045)).

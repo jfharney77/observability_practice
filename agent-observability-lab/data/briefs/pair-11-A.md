@@ -1,0 +1,5 @@
+- Distributed tracing can capture nested observations, including spans and events in LLM applications, although specific best practices for microservices architecture are not thoroughly covered (Source: Langfuse: Open Source LLM Engineering Platform, https://langfuse.com/docs).
+
+- The importance of tracing for enhancing observability in cloud-native applications is noted, yet there is a lack of focused discussion on how telemetry pipelines can achieve this (Source: Langfuse: Open Source LLM Engineering Platform, https://langfuse.com/docs).
+
+- Insights into tools for tracing and metrics management are provided, but there is no comprehensive list of tools or frameworks specifically tailored for building telemetry pipelines (Source: Langfuse: Open Source LLM Engineering Platform, https://langfuse.com/docs).

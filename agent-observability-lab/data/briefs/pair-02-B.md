@@ -1,0 +1,3 @@
+- Implementing OpenTelemetry effectively for agent telemetry involves capturing detailed hierarchical data, as highlighted by Langfuse, which emphasizes the importance of spans, generations, and events for better monitoring and debugging of LLM applications.
+- The OpenTelemetry GenAI Semantic Conventions document showcases how spans can standardize key attributes like model name and token usage, thereby enhancing observability and enabling effective correlation of telemetry data across distributed systems.
+- While integrating OpenTelemetry with existing telemetry solutions presents challenges, such as those related to state management in systems like LangGraph, further exploration is needed to identify specific hurdles and develop tailored solutions.

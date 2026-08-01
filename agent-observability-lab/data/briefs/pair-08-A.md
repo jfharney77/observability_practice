@@ -1,0 +1,5 @@
+- **Real-Time Anomaly Detection Algorithms**: A lightweight anomaly detector designed for multi-agent systems is detailed in the study "LumiMAS: Real-Time Failure Detection for Multi-Agent Systems," focusing on rapid failure flagging in milliseconds using a telemetry-based approach. (Source: LumiMAS: Real-Time Failure Detection for Multi-Agent Systems, https://arxiv.org/abs/2508.12412).
+
+- **Machine Learning Techniques**: The same study emphasizes the role of machine learning in enhancing anomaly detection accuracy, with the lightweight detector trained on benign telemetry data to improve its capabilities. (Source: LumiMAS: Real-Time Failure Detection for Multi-Agent Systems, https://arxiv.org/abs/2508.12412).
+
+- **Performance Metrics**: Performance metrics are indirectly discussed in the study, highlighting the efficiency of the anomaly detector, which serves as a benchmark for evaluating real-time systems. (Source: LumiMAS: Real-Time Failure Detection for Multi-Agent Systems, https://arxiv.org/abs/2508.12412).

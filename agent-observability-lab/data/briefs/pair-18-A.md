@@ -1,0 +1,5 @@
+- Solar photovoltaic (PV) technology is leading the way in renewable energy, representing the majority of new global electricity capacity additions due to decreasing module costs and favorable government policies. (Source: IEA Renewables Report, https://www.iea.org/reports/renewables)
+
+- The adoption of solar power is significantly influenced by economic factors, including the rapid decline in prices for solar panels, making it more accessible for consumers and businesses alike. (Source: IEA Renewables Report, https://www.iea.org/reports/renewables)
+
+- Supportive policies at both national and local levels are crucial for accelerating the deployment of solar energy systems, fostering an environment conducive to renewable energy investment and innovation. (Source: IEA Renewables Report, https://www.iea.org/reports/renewables)

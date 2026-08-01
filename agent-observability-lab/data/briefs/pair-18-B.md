@@ -1,0 +1,3 @@
+- Solar photovoltaic (PV) systems are leading the charge in new global electricity capacity, significantly outpacing other renewable sources.
+- The rapid adoption of solar power is primarily fueled by decreasing costs of solar modules and favorable government policies promoting renewable energy.
+- According to the IEA Renewables Report, the trend indicates a sustained growth trajectory for solar power in the global energy landscape. [Read more here](https://www.iea.org/reports/renewables).

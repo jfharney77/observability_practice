@@ -1,0 +1,5 @@
+- **Custom Evaluation Criteria**: Tailored scoring systems, as demonstrated in the "G-Eval" study, enhance the assessment of LLMs in legal contexts by correlating more closely with human judgments, indicating the necessity of specialized criteria for judicial decision-making. 
+
+- **Addressing Bias**: Research in "Judging LLM-as-a-Judge with MT-Bench" reveals various biases in LLM outputs such as position and verbosity bias, highlighting the importance of implementing techniques like order swapping and consistency filtering to ensure fairness in judicial applications.
+
+- **Best Practices for Rubric Development**: Emphasizing the alignment of evaluation criteria with human judgment is critical for developing evaluation rubrics, particularly in legal applications where accuracy and fairness are paramount, as noted in the findings from the "G-Eval" study.

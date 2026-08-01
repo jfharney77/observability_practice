@@ -1,0 +1,5 @@
+- **Evaluation Metrics in G-Eval**: G-Eval employs a combination of chain-of-thought reasoning and form-filling techniques to assess generated text against specific custom criteria, achieving a higher correlation with human evaluations compared to traditional metrics. (Source: "G-Eval: NLG Evaluation using GPT-4", [arxiv.org](https://arxiv.org/abs/2303.16634))
+
+- **Comparison with Traditional Methods**: G-Eval's focus on custom criteria and human correlation suggests potential advantages over traditional evaluation methods, although specific comparisons were not detailed in the sources found. (Source: "G-Eval: NLG Evaluation using GPT-4", [arxiv.org](https://arxiv.org/abs/2303.16634))
+
+- **Limitations of G-Eval**: While limitations in the context of judicial applications were not explicitly addressed, the focus on specific evaluation techniques may indicate challenges related to generalizability and comprehensiveness in complex judicial scenarios. (Source: "G-Eval: NLG Evaluation using GPT-4", [arxiv.org](https://arxiv.org/abs/2303.16634))

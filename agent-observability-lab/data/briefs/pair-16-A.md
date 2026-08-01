@@ -1,0 +1,5 @@
+- The study "Why Do Multi-Agent LLM Systems Fail? (MAST)" identifies multiple failure modes, including specification issues and inter-agent misalignment, that impact the consistency of agent benchmarks, highlighting the complexity of ensuring consistent performance across various environments. (Source: "Why Do Multi-Agent LLM Systems Fail? (MAST)", https://arxiv.org/abs/2503.13657)
+
+- The "tau-bench" framework emphasizes the importance of consistent evaluation metrics by assessing agent performance through deterministic checks and introducing pass^k, which evaluates success across multiple trials of the same task, thereby enhancing reliability in performance assessments. (Source: "tau-bench: Benchmarking Tool-Agent-User Interaction", https://arxiv.org/abs/2406.12045)
+
+- The "LangGraph" model offers a structural approach to benchmarking by modeling agent applications as state graphs, facilitating clearer evaluations and contributing to more reliable benchmarks in multi-agent systems through support for cycles, persistence, and streaming. (Source: "LangGraph: Multi-Agent Workflows", https://langchain-ai.github.io/langgraph/)
