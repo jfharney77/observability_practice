@@ -1,4 +1,5 @@
 {
+  "schema_version": 1,
   "run_id": "inject-loop-3",
   "trace_id": "9878d817f1c8547f68cf5c75c498dea8",
   "spans": [

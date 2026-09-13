@@ -1,4 +1,5 @@
 {
+  "schema_version": 1,
   "run_id": "inject-role-1",
   "trace_id": "f959cd09d1d0d263a90ab9e95dbe53c6",
   "spans": [

@@ -11,15 +11,16 @@ import argparse
 import json
 from pathlib import Path
 
+from app import trace_schema
+
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
-TRACES_DIR = DATA_DIR / "traces"
 
 STRATEGIES = ("raw", "compact", "hierarchical")
 HEAD = 120
 
 
 def load_trace(run_id: str) -> dict:
-    return json.loads((TRACES_DIR / f"{run_id}.json").read_text())
+    return trace_schema.load_run(run_id)
 
 
 def _head(value, limit: int = HEAD) -> str:

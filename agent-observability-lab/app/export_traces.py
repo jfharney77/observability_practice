@@ -3,8 +3,12 @@
     python -m app.export_traces --run-id <id>
     python -m app.export_traces --all          # every run in runs.jsonl
 
-THIS FILE FORMAT IS THE CONTRACT FOR SPECS 05-07:
+THIS FILE FORMAT IS THE CONTRACT FOR SPECS 01, 04-07. It is versioned: the
+authoritative definition is schema/trace-v1.json, and export_run validates
+against it before writing (app/trace_schema.py). Changing the shape below
+means bumping schema_version, not editing this docstring.
 {
+  "schema_version": 1,
   "run_id": str,
   "trace_id": str,
   "spans": [
@@ -12,7 +16,7 @@ THIS FILE FORMAT IS THE CONTRACT FOR SPECS 05-07:
       "span_id": str,
       "parent_span_id": str | null,
       "name": str,               # e.g. "planner", "ChatOpenAI", "web_search"
-      "kind": str,               # SPAN | GENERATION | EVENT (Langfuse types)
+      "kind": str,               # Langfuse type; this app emits CHAIN | GENERATION | TOOL
       "start_time": iso8601,
       "end_time": iso8601,
       "duration_ms": float,
@@ -38,9 +42,8 @@ load_dotenv()
 
 from langfuse import get_client  # noqa: E402
 
+from app.trace_schema import CURRENT_VERSION, TRACES_DIR, dump_trace  # noqa: E402
 from app.tools import DATA_DIR  # noqa: E402
-
-TRACES_DIR = DATA_DIR / "traces"
 RUNS_PATH = DATA_DIR / "runs.jsonl"
 
 
@@ -88,19 +91,22 @@ def fetch_trace_id(client, run_id: str, retries: int = 10, delay: float = 3.0) -
     raise LookupError(f"no trace found in Langfuse for session/run '{run_id}'")
 
 
-def export_run(client, run_id: str) -> str:
-    trace_id = fetch_trace_id(client, run_id)
-    trace = client.api.trace.get(trace_id)
-    observations = sorted(trace.observations, key=lambda o: o.start_time)
-    out = {
+def build_trace(run_id: str, trace_id: str, observations) -> dict:
+    """Langfuse observations -> the versioned trace dict (no I/O)."""
+    observations = sorted(observations, key=lambda o: o.start_time)
+    return {
+        "schema_version": CURRENT_VERSION,
         "run_id": run_id,
         "trace_id": trace_id,
         "spans": [_normalize(o) for o in observations],
     }
-    TRACES_DIR.mkdir(parents=True, exist_ok=True)
-    path = TRACES_DIR / f"{run_id}.json"
-    path.write_text(json.dumps(out, indent=2, default=str))
-    return str(path)
+
+
+def export_run(client, run_id: str) -> str:
+    trace_id = fetch_trace_id(client, run_id)
+    trace = client.api.trace.get(trace_id)
+    out = build_trace(run_id, trace_id, trace.observations)
+    return dump_trace(out, TRACES_DIR / f"{run_id}.json")
 
 
 def main():

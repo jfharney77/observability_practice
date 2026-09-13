@@ -1,4 +1,5 @@
 {
+  "schema_version": 1,
   "run_id": "demo-1",
   "trace_id": "9c0b86fd85cf815d62f7a790f03d28d4",
   "spans": [

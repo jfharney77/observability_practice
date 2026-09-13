@@ -1,4 +1,5 @@
 {
+  "schema_version": 1,
   "run_id": "inject-drop-2",
   "trace_id": "fd6229b0ccc736f48a5953e39d1e956f",
   "spans": [

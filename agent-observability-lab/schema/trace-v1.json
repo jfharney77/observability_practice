@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "trace-v1.json",
+  "title": "Normalized agent trace, version 1",
+  "description": "data/traces/<run_id>.json as written by app/export_traces.py and read by specs 01, 04-07. Any change to the exporter's output shape must either bump schema_version (new schema file) or fail validation against this one.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "run_id", "trace_id", "spans"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "run_id": {"type": "string", "minLength": 1},
+    "trace_id": {"type": "string", "minLength": 1},
+    "spans": {
+      "type": "array",
+      "description": "Sorted by start_time; parent_span_id links give the tree.",
+      "items": {"$ref": "#/$defs/span"}
+    }
+  },
+  "$defs": {
+    "timestamp": {
+      "type": ["string", "null"],
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?([+-]\\d{2}:\\d{2}|Z)?$"
+    },
+    "span": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "span_id", "parent_span_id", "name", "kind", "start_time", "end_time",
+        "duration_ms", "model", "tokens", "input", "output", "level", "status_message"
+      ],
+      "properties": {
+        "span_id": {"type": "string", "minLength": 1},
+        "parent_span_id": {"type": ["string", "null"]},
+        "name": {"type": "string"},
+        "kind": {
+          "description": "Langfuse observation type. This app emits CHAIN, GENERATION and TOOL.",
+          "enum": ["SPAN", "GENERATION", "EVENT", "AGENT", "TOOL", "CHAIN",
+                   "RETRIEVER", "EVALUATOR", "EMBEDDING", "GUARDRAIL"]
+        },
+        "start_time": {"$ref": "#/$defs/timestamp"},
+        "end_time": {"$ref": "#/$defs/timestamp"},
+        "duration_ms": {"type": ["number", "null"]},
+        "model": {"type": ["string", "null"], "description": "GENERATION spans only"},
+        "tokens": {
+          "oneOf": [
+            {"type": "null"},
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["prompt", "completion", "total"],
+              "properties": {
+                "prompt": {"type": "integer", "minimum": 0},
+                "completion": {"type": "integer", "minimum": 0},
+                "total": {"type": "integer", "minimum": 0}
+              }
+            }
+          ]
+        },
+        "input": {"description": "Any JSON value"},
+        "output": {"description": "Any JSON value"},
+        "level": {"enum": ["DEBUG", "DEFAULT", "WARNING", "ERROR"]},
+        "status_message": {"type": ["string", "null"]}
+      }
+    }
+  }
+}

@@ -4,11 +4,11 @@ EPI features (LumiMAS Appendix B, cut to what our trace contract carries) and a
 cheap semantic vector (TF-IDF over concatenated GENERATION outputs — offline
 substitute for sentence-transformers, see SHOWDOWN.md deviations).
 """
-import json
 from datetime import datetime
 from pathlib import Path
 
-TRACES_DIR = Path(__file__).resolve().parent.parent / "data" / "traces"
+from app import trace_schema
+from app.trace_schema import TRACES_DIR  # noqa: F401  -- re-exported for benchmark
 
 EPI_NAMES = [
     "total_duration_ms", "n_llm_calls", "n_tool_calls", "tool_failures",
@@ -19,7 +19,7 @@ EPI_NAMES = [
 
 
 def load_trace(path: Path) -> dict:
-    return json.loads(Path(path).read_text())
+    return trace_schema.load_trace(Path(path))
 
 
 def _ts(s):

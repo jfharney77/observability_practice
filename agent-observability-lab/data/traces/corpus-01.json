@@ -1,4 +1,5 @@
 {
+  "schema_version": 1,
   "run_id": "corpus-01",
   "trace_id": "d993f346b7cacb71b3c74a11e2a01366",
   "spans": [

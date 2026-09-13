@@ -22,12 +22,12 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
+from app import trace_schema  # noqa: E402
 from evals.geval import CRITERIA, criterion_sha, generate_rubric, score  # noqa: E402
 from evals.geval import _judge_model, judge_temperature  # noqa: E402
 
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 RUNS_PATH = DATA_DIR / "runs.jsonl"
-TRACES_DIR = DATA_DIR / "traces"
 SCORES_PATH = DATA_DIR / "scores.jsonl"
 CALIBRATION_PATH = Path(__file__).parent / "calibration.jsonl"
 
@@ -39,10 +39,10 @@ def load_runs() -> list[dict]:
 
 def tool_outputs_for(run_id: str) -> str:
     """Flatten the run's web_search spans into the evidence the writer had."""
-    path = TRACES_DIR / f"{run_id}.json"
+    path = trace_schema.TRACES_DIR / f"{run_id}.json"
     if not path.exists():
         raise FileNotFoundError(f"no trace for {run_id} — run app.export_traces first")
-    spans = json.loads(path.read_text())["spans"]
+    spans = trace_schema.load_trace(path)["spans"]
     blocks = []
     for span in spans:
         if span["kind"] != "TOOL" or span["name"] != "web_search":

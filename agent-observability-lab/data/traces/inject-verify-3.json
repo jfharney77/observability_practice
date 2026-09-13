@@ -1,4 +1,5 @@
 {
+  "schema_version": 1,
   "run_id": "inject-verify-3",
   "trace_id": "87f8a33b656ff84d9b5416f71f6eca69",
   "spans": [

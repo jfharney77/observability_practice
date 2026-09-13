@@ -1,4 +1,5 @@
 {
+  "schema_version": 1,
   "run_id": "inject-benign-1",
   "trace_id": "ba8d69b9e697b43f114add6f1513d672",
   "spans": [

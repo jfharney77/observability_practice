@@ -27,9 +27,8 @@ import json
 import re
 import sys
 
+from app import trace_schema
 from app.tools import DATA_DIR
-
-TRACES_DIR = DATA_DIR / "traces"
 BRIEFS_DIR = DATA_DIR / "briefs"
 LABELS_PATH = DATA_DIR / "run_labels.jsonl"
 ANNOTATIONS_PATH = DATA_DIR / "annotations.jsonl"
@@ -90,7 +89,7 @@ def load_annotations() -> dict[str, list[str]]:
 
 
 def label_run(run_id: str, annotations: dict[str, list[str]] | None = None) -> dict:
-    trace = json.loads((TRACES_DIR / f"{run_id}.json").read_text())
+    trace = trace_schema.load_run(run_id)
     searches = sum(1 for s in trace["spans"]
                    if s["kind"] == "TOOL" and s["name"] == "web_search")
     brief_path = BRIEFS_DIR / f"{run_id}.md"
@@ -109,7 +108,8 @@ def label_run(run_id: str, annotations: dict[str, list[str]] | None = None) -> d
 
 def build_labels() -> list[dict]:
     annotations = load_annotations()
-    return [label_run(p.stem, annotations) for p in sorted(TRACES_DIR.glob("*.json"))]
+    return [label_run(p.stem, annotations)
+            for p in sorted(trace_schema.TRACES_DIR.glob("*.json"))]
 
 
 def load_labels() -> dict[str, dict]:
