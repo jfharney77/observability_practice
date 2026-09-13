@@ -274,6 +274,7 @@ def _warn_if_uncalibrated(metric: str, criterion: str) -> None:
 
 def _write_calibration_record(metric: str, criterion: str, human: dict, rows, used: list[dict],
                               stats: dict) -> Path:
+    commit = _git_commit()  # before writing anything, or the record marks itself dirty
     now = datetime.now(timezone.utc)
     utc = now.strftime("%Y%m%dT%H%M%SZ")
     out_dir = CALIBRATION_RECORDS_DIR / utc
@@ -301,7 +302,7 @@ def _write_calibration_record(metric: str, criterion: str, human: dict, rows, us
         "labeled_set_sha256": _labeled_set_sha(human),
         "labeled_set_n": len(human),
         "scores_source": "data/scores.jsonl (latest line per run for this criterion_sha)",
-        "git_commit": _git_commit(),
+        "git_commit": commit,
         "command": f"python -m evals.run_geval --metric {metric} --calibrate",
         **stats,
         "reliability_curve": reliability_curve(rows),
