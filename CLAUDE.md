@@ -27,7 +27,7 @@ python -m app.run --topic "..." [--run-id <id>] [--n 10]   # run the app, append
 python -m app.export_traces --run-id <id> | --all          # Langfuse → data/traces/<run_id>.json
 
 python -m evals.run_geval [--metric groundedness|instruction_adherence]  # appends to data/scores.jsonl
-python -m evals.run_geval --calibrate                      # judge vs evals/calibration.jsonl
+python -m evals.run_geval --calibrate                      # judge vs evals/calibration.jsonl -> dated record in evals/calibration/<UTC>/ + evals/README.md
 
 python -m evals.run_pairwise [--judge-only|--regenerate]   # Spec 02: A/B judge both orders -> data/pairwise.jsonl + evals/BIAS_REPORT.md
 python -m evals.passk [--k 8] [--task task-02]             # Spec 03: state-checked pass^k -> data/passk.jsonl + data/passk_report.md
