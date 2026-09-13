@@ -16,11 +16,18 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
+from app.corpus_labels import SUBSETS, select_runs  # noqa: E402
 from telemetry.classify import LABELS, classify_run, compact  # noqa: E402
 from telemetry.detector import Detector  # noqa: E402
 from telemetry.features import TRACES_DIR, load_trace  # noqa: E402
 
 OUT_PATH = Path(__file__).parent / "SHOWDOWN.md"
+
+# Which benign-corpus runs the detector learns "normal" from (data/run_labels.jsonl).
+# "all" on purpose: only 2/20 corpus runs are clean, too few to fit a forest, so
+# Spec 07's normal includes the organic search-limit and citation defects.
+# See data/traces/CORPUS.md. Override with --corpus-subset to measure the effect.
+CORPUS_SUBSET = "all"
 
 
 def f1(tp, fp, fn):
@@ -85,18 +92,27 @@ def llm_judge(traces) -> tuple[list[bool], float, int]:
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--skip-llm", action="store_true")
+    p.add_argument("--corpus-subset", choices=sorted(SUBSETS), default=CORPUS_SUBSET,
+                   help=f"benign corpus subset to train/validate on (default: {CORPUS_SUBSET})")
     args = p.parse_args()
 
-    corpus = sorted(TRACES_DIR.glob("corpus-*.json"))
-    train = [load_trace(p) for p in corpus[:15]]
-    val = [load_trace(p) for p in corpus[15:20]]
+    corpus_ids = select_runs(sorted(t.stem for t in TRACES_DIR.glob("corpus-*.json")),
+                             args.corpus_subset)
+    if len(corpus_ids) < 4:
+        raise SystemExit(f"corpus subset {args.corpus_subset!r} has {len(corpus_ids)} "
+                         "runs — too few to train and validate a detector")
+    corpus = [TRACES_DIR / f"{r}.json" for r in corpus_ids]
+    split = len(corpus) * 3 // 4
+    train = [load_trace(p) for p in corpus[:split]]
+    val = [load_trace(p) for p in corpus[split:]]
     test_paths = sorted(TRACES_DIR.glob("inject-*.json"))
     if not test_paths:
         raise SystemExit("no inject-* traces yet — run failures/run_batch.py first")
     test = [load_trace(p) for p in test_paths]
     truth = [injection_of(t["run_id"]) for t in test]
     labels = [inj != "benign" for inj in truth]
-    print(f"train={len(train)} val={len(val)} test={len(test)} "
+    print(f"corpus subset={args.corpus_subset} "
+          f"train={len(train)} val={len(val)} test={len(test)} "
           f"({sum(labels)} injected / {len(labels) - sum(labels)} benign)")
 
     results, dets = {}, {}
@@ -146,6 +162,7 @@ def main():
 
     lines = [
         "# Spec 07 — LumiMAS-Lite Showdown", "",
+        f"Corpus subset: `{args.corpus_subset}` (data/run_labels.jsonl). "
         f"Train: {len(train)} benign corpus traces; validation: {len(val)}; "
         f"test: {len(test)} Spec 05 batch traces ({sum(labels)} injected, "
         f"{len(labels) - sum(labels)} benign). Detectors: IsolationForest per "
