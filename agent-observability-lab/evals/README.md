@@ -7,8 +7,8 @@ record for the Spec 01 G-Eval judge. The reasoning behind the numbers is in
 
 ## G-Eval groundedness: current calibration
 
-Recorded 2026-09-13 (UTC) by the command below. Record:
-`evals/calibration/` (latest directory; see the history table).
+Recorded 2026-09-13T19:28:51Z by the command below. Record:
+`evals/calibration/20260913T192851Z/`.
 
 | | |
 |---|---|
@@ -73,6 +73,9 @@ history is how drift becomes visible.
 ### History
 
 <!-- calibration-history:begin -->
+| UTC | metric | criterion | judge model | temp | n | exact | ±1 | κ | κ (quadratic) | bias | labeled set | record |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-09-13T19:28:51+00:00 | groundedness | `58e390ca` | gpt-4o | 0.0 | 10 | 7/10 | 9/10 | 0.58 | 0.88 | +0.20 | `fd90ccfd901a` | `calibration/20260913T192851Z/` |
 <!-- calibration-history:end -->
 
 Earlier agreement numbers (v1 and v2 criterion wordings, measured before records

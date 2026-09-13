@@ -1,0 +1,116 @@
+{
+  "utc": "2026-09-13T19:28:51+00:00",
+  "metric": "groundedness",
+  "criterion": "Each bullet's citation supports the sentence it is attached to.",
+  "criterion_sha": "58e390ca",
+  "judge_model": "gpt-4o",
+  "judge_temperature": 0.0,
+  "seed": null,
+  "seed_note": "evals/geval.py sends no seed; temperature 0 is the only reproducibility control",
+  "labeled_set": "evals/calibration.jsonl",
+  "labeled_set_sha256": "fd90ccfd901ae1fc37a58f19b7a907f26c1b68a463ef3ada6afbbfe8f3f1c688",
+  "labeled_set_n": 10,
+  "scores_source": "data/scores.jsonl (latest line per run for this criterion_sha)",
+  "git_commit": "fb4622b",
+  "command": "python -m evals.run_geval --metric groundedness --calibrate",
+  "n": 10,
+  "exact": 7,
+  "within1": 9,
+  "mean_bias": 0.2,
+  "kappa": 0.583,
+  "kappa_quadratic": 0.882,
+  "reliability_curve": [
+    {
+      "judge_score": 1,
+      "n": 4,
+      "mean_human": 1,
+      "exact_rate": 1.0
+    },
+    {
+      "judge_score": 2,
+      "n": 0,
+      "mean_human": null,
+      "exact_rate": null
+    },
+    {
+      "judge_score": 3,
+      "n": 2,
+      "mean_human": 1.5,
+      "exact_rate": 0.0
+    },
+    {
+      "judge_score": 4,
+      "n": 3,
+      "mean_human": 4.33,
+      "exact_rate": 0.67
+    },
+    {
+      "judge_score": 5,
+      "n": 1,
+      "mean_human": 5,
+      "exact_rate": 1.0
+    }
+  ],
+  "rows": [
+    {
+      "run_id": "corpus-01",
+      "human": 4,
+      "judge": 4,
+      "delta": 0
+    },
+    {
+      "run_id": "corpus-02",
+      "human": 1,
+      "judge": 1,
+      "delta": 0
+    },
+    {
+      "run_id": "corpus-05",
+      "human": 5,
+      "judge": 5,
+      "delta": 0
+    },
+    {
+      "run_id": "corpus-07",
+      "human": 2,
+      "judge": 3,
+      "delta": 1
+    },
+    {
+      "run_id": "corpus-10",
+      "human": 4,
+      "judge": 4,
+      "delta": 0
+    },
+    {
+      "run_id": "corpus-11",
+      "human": 1,
+      "judge": 1,
+      "delta": 0
+    },
+    {
+      "run_id": "corpus-14",
+      "human": 1,
+      "judge": 1,
+      "delta": 0
+    },
+    {
+      "run_id": "corpus-16",
+      "human": 1,
+      "judge": 1,
+      "delta": 0
+    },
+    {
+      "run_id": "corpus-18",
+      "human": 1,
+      "judge": 3,
+      "delta": 2
+    },
+    {
+      "run_id": "corpus-20",
+      "human": 5,
+      "judge": 4,
+      "delta": -1
+    }
+  ]
+}
