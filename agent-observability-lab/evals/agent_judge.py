@@ -1,6 +1,7 @@
 """Spec 04 agent-as-a-judge: a plain loop over a requirements DAG.
 
     python -m evals.agent_judge [--run-id corpus-01 | --runs corpus-01..corpus-10]
+    python -m evals.agent_judge --run-id inject-drop-1 --run-id inject-benign-1   # repeatable
 
 Deterministic requirements (R0 file exists, R4 tool called, R5 wall time) never
 touch an LLM. R1–R3 gather evidence with locate/read/read_trace, then one ask()
@@ -105,12 +106,13 @@ def write_report(run_id: str, results: dict) -> None:
 
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument("--run-id", default=None)
+    p.add_argument("--run-id", action="append", default=None,
+                   help="repeatable; use for inject-* runs (unpadded numbers)")
     p.add_argument("--runs", default="corpus-01..corpus-10",
                    help="range like corpus-01..corpus-10")
     args = p.parse_args()
     if args.run_id:
-        run_ids = [args.run_id]
+        run_ids = args.run_id
     else:
         start, end = args.runs.split("..")
         prefix = start.rsplit("-", 1)[0]
